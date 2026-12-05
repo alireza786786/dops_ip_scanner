@@ -1,0 +1,6407 @@
+{
+ "scanned_at": "2026-12-05T04:42:12+00:00",
+ "vantage": "github-actions",
+ "port": 443,
+ "tested": 1106,
+ "alive": 518,
+ "verified": 516,
+ "seeds": 10,
+ "failures": {
+  "timeout": 580,
+  "rst": 8
+ },
+ "ips": [
+  {
+   "ip": "104.16.123.234",
+   "ping_ms": 15.9,
+   "connect_ms": 24.1,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.87",
+   "ping_ms": 11.4,
+   "connect_ms": 24.9,
+   "jitter_ms": 0.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.40.147",
+   "ping_ms": 11.8,
+   "connect_ms": 25.1,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.230.88",
+   "ping_ms": 14.4,
+   "connect_ms": 24.2,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.215.151",
+   "ping_ms": 14.1,
+   "connect_ms": 24.8,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.100.236",
+   "ping_ms": 16.8,
+   "connect_ms": 25.9,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.98",
+   "ping_ms": 19.8,
+   "connect_ms": 25.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.0.242",
+   "ping_ms": 13.5,
+   "connect_ms": 25.2,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.28.227",
+   "ping_ms": 14.6,
+   "connect_ms": 23.3,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.177.210",
+   "ping_ms": 13.7,
+   "connect_ms": 25.9,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.182.184",
+   "ping_ms": 18.7,
+   "connect_ms": 26.7,
+   "jitter_ms": 0.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.150.174",
+   "ping_ms": 10.7,
+   "connect_ms": 23.4,
+   "jitter_ms": 7.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.196.188",
+   "ping_ms": 14.0,
+   "connect_ms": 24.7,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.19.48",
+   "ping_ms": 14.4,
+   "connect_ms": 25.7,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.62.100",
+   "ping_ms": 10.6,
+   "connect_ms": 23.6,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.222.239",
+   "ping_ms": 13.9,
+   "connect_ms": 27.0,
+   "jitter_ms": 0.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.222.187",
+   "ping_ms": 11.2,
+   "connect_ms": 25.9,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.214.10",
+   "ping_ms": 13.0,
+   "connect_ms": 24.4,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.23",
+   "ping_ms": 134.3,
+   "connect_ms": 26.4,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.117",
+   "ping_ms": 12.7,
+   "connect_ms": 27.5,
+   "jitter_ms": 0.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.209.61",
+   "ping_ms": 14.7,
+   "connect_ms": 24.4,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.32.227",
+   "ping_ms": 11.6,
+   "connect_ms": 25.1,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.166",
+   "ping_ms": 11.7,
+   "connect_ms": 26.8,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.158.206",
+   "ping_ms": 22.6,
+   "connect_ms": 26.8,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.58.213",
+   "ping_ms": 12.2,
+   "connect_ms": 24.2,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.90.244",
+   "ping_ms": 13.8,
+   "connect_ms": 26.7,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.121.191",
+   "ping_ms": 15.6,
+   "connect_ms": 25.9,
+   "jitter_ms": 3.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.159.130",
+   "ping_ms": 11.1,
+   "connect_ms": 25.4,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.142",
+   "ping_ms": 14.2,
+   "connect_ms": 25.4,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.203",
+   "ping_ms": 13.4,
+   "connect_ms": 25.1,
+   "jitter_ms": 6.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.112.132",
+   "ping_ms": 14.1,
+   "connect_ms": 27.9,
+   "jitter_ms": 0.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.191",
+   "ping_ms": 18.8,
+   "connect_ms": 27.8,
+   "jitter_ms": 0.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.219.187",
+   "ping_ms": 15.7,
+   "connect_ms": 25.6,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.122.152",
+   "ping_ms": 18.4,
+   "connect_ms": 26.4,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.29.41",
+   "ping_ms": 13.2,
+   "connect_ms": 27.3,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.170",
+   "ping_ms": 14.7,
+   "connect_ms": 26.5,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.220",
+   "ping_ms": 16.3,
+   "connect_ms": 25.9,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.159.69",
+   "ping_ms": 12.7,
+   "connect_ms": 27.2,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.109.207",
+   "ping_ms": 12.8,
+   "connect_ms": 24.2,
+   "jitter_ms": 8.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.34.220",
+   "ping_ms": 11.1,
+   "connect_ms": 27.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443,
+    2053,
+    2083,
+    2087,
+    2096,
+    8443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.63",
+   "ping_ms": 12.0,
+   "connect_ms": 26.7,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.1.131",
+   "ping_ms": 14.2,
+   "connect_ms": 23.3,
+   "jitter_ms": 10.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.153.109",
+   "ping_ms": 12.2,
+   "connect_ms": 24.5,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.121.130",
+   "ping_ms": 14.8,
+   "connect_ms": 27.2,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.160.138",
+   "ping_ms": 15.6,
+   "connect_ms": 26.0,
+   "jitter_ms": 5.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.165.178",
+   "ping_ms": 11.2,
+   "connect_ms": 27.4,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.64",
+   "ping_ms": 13.4,
+   "connect_ms": 27.3,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.25.36",
+   "ping_ms": 11.3,
+   "connect_ms": 28.0,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.39",
+   "ping_ms": 15.5,
+   "connect_ms": 26.1,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.182.101",
+   "ping_ms": 12.4,
+   "connect_ms": 25.7,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.119.50",
+   "ping_ms": 13.1,
+   "connect_ms": 28.1,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.174",
+   "ping_ms": 11.5,
+   "connect_ms": 27.7,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.118.110",
+   "ping_ms": 13.5,
+   "connect_ms": 25.9,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.158.102",
+   "ping_ms": 13.3,
+   "connect_ms": 25.0,
+   "jitter_ms": 8.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.206.33",
+   "ping_ms": 13.1,
+   "connect_ms": 28.4,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.204.143",
+   "ping_ms": 13.1,
+   "connect_ms": 26.5,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.132.62",
+   "ping_ms": 13.5,
+   "connect_ms": 27.6,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.248.100",
+   "ping_ms": 17.3,
+   "connect_ms": 28.0,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.104.6",
+   "ping_ms": 17.4,
+   "connect_ms": 26.6,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.211.247",
+   "ping_ms": 14.1,
+   "connect_ms": 28.4,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.106.41",
+   "ping_ms": 9.8,
+   "connect_ms": 24.1,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.126.154",
+   "ping_ms": 16.0,
+   "connect_ms": 28.6,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.63.246",
+   "ping_ms": 15.1,
+   "connect_ms": 27.6,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.215.149",
+   "ping_ms": 14.6,
+   "connect_ms": 25.2,
+   "jitter_ms": 8.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.217.198",
+   "ping_ms": 13.2,
+   "connect_ms": 25.6,
+   "jitter_ms": 7.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.142.253",
+   "ping_ms": 14.0,
+   "connect_ms": 27.5,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.136.67",
+   "ping_ms": 15.5,
+   "connect_ms": 26.4,
+   "jitter_ms": 5.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.143",
+   "ping_ms": 11.9,
+   "connect_ms": 25.4,
+   "jitter_ms": 8.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.238",
+   "ping_ms": 13.9,
+   "connect_ms": 25.4,
+   "jitter_ms": 8.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.75",
+   "ping_ms": 9.8,
+   "connect_ms": 26.5,
+   "jitter_ms": 5.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.55",
+   "ping_ms": 66.0,
+   "connect_ms": 27.8,
+   "jitter_ms": 3.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.169",
+   "ping_ms": 17.1,
+   "connect_ms": 24.9,
+   "jitter_ms": 9.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.199.241",
+   "ping_ms": 14.8,
+   "connect_ms": 28.6,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.135.236",
+   "ping_ms": 13.0,
+   "connect_ms": 25.6,
+   "jitter_ms": 8.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.18.48",
+   "ping_ms": 13.8,
+   "connect_ms": 28.8,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.41.170",
+   "ping_ms": 15.2,
+   "connect_ms": 25.3,
+   "jitter_ms": 8.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.202",
+   "ping_ms": 13.8,
+   "connect_ms": 28.9,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.49.46",
+   "ping_ms": 12.5,
+   "connect_ms": 28.7,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.207.244",
+   "ping_ms": 14.2,
+   "connect_ms": 28.3,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.96.109",
+   "ping_ms": 12.1,
+   "connect_ms": 27.6,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.97.153",
+   "ping_ms": 11.3,
+   "connect_ms": 26.2,
+   "jitter_ms": 7.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.89.13",
+   "ping_ms": 16.0,
+   "connect_ms": 28.0,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.33.83",
+   "ping_ms": 13.0,
+   "connect_ms": 28.4,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.212.9",
+   "ping_ms": 14.6,
+   "connect_ms": 29.4,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.137.195",
+   "ping_ms": 11.8,
+   "connect_ms": 29.2,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.78.111",
+   "ping_ms": 10.3,
+   "connect_ms": 27.8,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.75",
+   "ping_ms": 15.4,
+   "connect_ms": 27.5,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.31",
+   "ping_ms": 12.6,
+   "connect_ms": 29.0,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.154.6",
+   "ping_ms": 14.2,
+   "connect_ms": 26.7,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.182",
+   "ping_ms": 18.7,
+   "connect_ms": 28.9,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.4.57",
+   "ping_ms": 12.0,
+   "connect_ms": 29.0,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.185",
+   "ping_ms": 16.1,
+   "connect_ms": 28.5,
+   "jitter_ms": 3.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.213.87",
+   "ping_ms": 14.3,
+   "connect_ms": 27.9,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.99.198",
+   "ping_ms": 23.8,
+   "connect_ms": 25.1,
+   "jitter_ms": 10.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.138.27",
+   "ping_ms": 11.2,
+   "connect_ms": 28.1,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.154.116",
+   "ping_ms": 17.0,
+   "connect_ms": 29.8,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.246",
+   "ping_ms": 15.4,
+   "connect_ms": 28.6,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.3.4",
+   "ping_ms": 13.1,
+   "connect_ms": 25.4,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.102.42",
+   "ping_ms": 11.3,
+   "connect_ms": 27.0,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.16.20",
+   "ping_ms": 18.3,
+   "connect_ms": 26.8,
+   "jitter_ms": 7.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.49.63",
+   "ping_ms": 12.4,
+   "connect_ms": 28.3,
+   "jitter_ms": 4.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.13",
+   "ping_ms": 12.2,
+   "connect_ms": 29.5,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.157.239",
+   "ping_ms": 16.2,
+   "connect_ms": 26.2,
+   "jitter_ms": 8.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.195",
+   "ping_ms": 13.7,
+   "connect_ms": 25.3,
+   "jitter_ms": 10.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.208.183",
+   "ping_ms": 15.5,
+   "connect_ms": 27.9,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.139",
+   "ping_ms": 10.6,
+   "connect_ms": 28.7,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.44.153",
+   "ping_ms": 12.1,
+   "connect_ms": 27.9,
+   "jitter_ms": 5.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.194.77",
+   "ping_ms": 14.2,
+   "connect_ms": 27.6,
+   "jitter_ms": 6.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.26.229",
+   "ping_ms": 19.5,
+   "connect_ms": 23.9,
+   "jitter_ms": 13.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.208.80",
+   "ping_ms": 13.5,
+   "connect_ms": 27.9,
+   "jitter_ms": 5.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.74.24",
+   "ping_ms": 14.8,
+   "connect_ms": 29.0,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.56.30",
+   "ping_ms": 10.4,
+   "connect_ms": 28.6,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.209.22",
+   "ping_ms": 20.8,
+   "connect_ms": 28.9,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.247.198",
+   "ping_ms": 16.9,
+   "connect_ms": 29.1,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.178",
+   "ping_ms": 11.4,
+   "connect_ms": 25.9,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.99.200",
+   "ping_ms": 15.0,
+   "connect_ms": 27.2,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.216.93",
+   "ping_ms": 13.8,
+   "connect_ms": 29.6,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.78.228",
+   "ping_ms": 11.1,
+   "connect_ms": 29.1,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.152.216",
+   "ping_ms": 14.8,
+   "connect_ms": 26.1,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.8.186",
+   "ping_ms": 14.2,
+   "connect_ms": 30.4,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.36.127",
+   "ping_ms": 10.4,
+   "connect_ms": 30.2,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.170.198",
+   "ping_ms": 15.5,
+   "connect_ms": 28.4,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.235.229",
+   "ping_ms": 13.9,
+   "connect_ms": 27.8,
+   "jitter_ms": 6.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.12.116",
+   "ping_ms": 11.0,
+   "connect_ms": 30.5,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.59.213",
+   "ping_ms": 11.3,
+   "connect_ms": 28.9,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.217.29",
+   "ping_ms": 9.8,
+   "connect_ms": 31.1,
+   "jitter_ms": 0.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.168",
+   "ping_ms": 13.9,
+   "connect_ms": 26.1,
+   "jitter_ms": 10.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.223.166",
+   "ping_ms": 14.5,
+   "connect_ms": 30.6,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.195.67",
+   "ping_ms": 11.6,
+   "connect_ms": 27.3,
+   "jitter_ms": 7.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.117.155",
+   "ping_ms": 12.3,
+   "connect_ms": 28.4,
+   "jitter_ms": 5.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.216.169",
+   "ping_ms": 20.3,
+   "connect_ms": 29.7,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.41.148",
+   "ping_ms": 11.5,
+   "connect_ms": 28.3,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.103.71",
+   "ping_ms": 12.1,
+   "connect_ms": 28.7,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.97",
+   "ping_ms": 12.2,
+   "connect_ms": 26.4,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.58.115",
+   "ping_ms": 11.0,
+   "connect_ms": 29.1,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.226.209",
+   "ping_ms": 12.9,
+   "connect_ms": 28.3,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.75",
+   "ping_ms": 62.3,
+   "connect_ms": 27.0,
+   "jitter_ms": 8.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.103.220",
+   "ping_ms": 13.4,
+   "connect_ms": 28.0,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.201.187",
+   "ping_ms": 15.8,
+   "connect_ms": 28.1,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.108.42",
+   "ping_ms": 12.2,
+   "connect_ms": 26.4,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.165",
+   "ping_ms": 11.6,
+   "connect_ms": 27.7,
+   "jitter_ms": 7.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.49.239",
+   "ping_ms": 11.6,
+   "connect_ms": 30.6,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.49.62",
+   "ping_ms": 16.0,
+   "connect_ms": 29.9,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.34.235",
+   "ping_ms": 27.6,
+   "connect_ms": 26.5,
+   "jitter_ms": 10.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.176",
+   "ping_ms": 11.6,
+   "connect_ms": 27.2,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.60.173",
+   "ping_ms": 9.8,
+   "connect_ms": 29.4,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.10",
+   "ping_ms": 15.2,
+   "connect_ms": 29.7,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.6.232",
+   "ping_ms": 13.4,
+   "connect_ms": 29.1,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.52",
+   "ping_ms": 13.3,
+   "connect_ms": 30.9,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.5.117",
+   "ping_ms": 11.0,
+   "connect_ms": 28.7,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.72.5",
+   "ping_ms": 10.4,
+   "connect_ms": 28.5,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.125.147",
+   "ping_ms": 10.8,
+   "connect_ms": 30.6,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.199.176",
+   "ping_ms": 13.5,
+   "connect_ms": 29.9,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.20.69",
+   "ping_ms": 13.2,
+   "connect_ms": 29.6,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.180",
+   "ping_ms": 9.8,
+   "connect_ms": 31.0,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.187.232",
+   "ping_ms": 14.2,
+   "connect_ms": 29.5,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.97.183",
+   "ping_ms": 15.2,
+   "connect_ms": 30.8,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.102",
+   "ping_ms": 11.5,
+   "connect_ms": 28.3,
+   "jitter_ms": 7.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.217.252",
+   "ping_ms": 16.7,
+   "connect_ms": 31.2,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.4",
+   "ping_ms": 13.5,
+   "connect_ms": 29.1,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.132",
+   "ping_ms": 10.5,
+   "connect_ms": 30.4,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.226.172",
+   "ping_ms": 19.4,
+   "connect_ms": 29.7,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.34.66",
+   "ping_ms": 30.4,
+   "connect_ms": 29.6,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.181.146",
+   "ping_ms": 13.3,
+   "connect_ms": 29.0,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.52.33",
+   "ping_ms": 16.4,
+   "connect_ms": 23.7,
+   "jitter_ms": 17.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.3.133",
+   "ping_ms": 10.9,
+   "connect_ms": 29.7,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.209.24",
+   "ping_ms": 12.0,
+   "connect_ms": 31.3,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.139.23",
+   "ping_ms": 11.1,
+   "connect_ms": 30.0,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.193.198",
+   "ping_ms": 13.3,
+   "connect_ms": 29.4,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.47.235",
+   "ping_ms": 12.0,
+   "connect_ms": 31.0,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.84.83",
+   "ping_ms": 13.8,
+   "connect_ms": 29.8,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.100.161",
+   "ping_ms": 11.6,
+   "connect_ms": 30.4,
+   "jitter_ms": 4.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.233",
+   "ping_ms": 55.6,
+   "connect_ms": 26.5,
+   "jitter_ms": 12.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.156",
+   "ping_ms": 10.7,
+   "connect_ms": 26.1,
+   "jitter_ms": 12.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.49.224",
+   "ping_ms": 14.1,
+   "connect_ms": 29.4,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.60.89",
+   "ping_ms": 14.8,
+   "connect_ms": 30.8,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.190.146",
+   "ping_ms": 15.0,
+   "connect_ms": 28.4,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.198.83",
+   "ping_ms": 12.2,
+   "connect_ms": 28.9,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.66",
+   "ping_ms": 21.5,
+   "connect_ms": 29.9,
+   "jitter_ms": 5.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.20.225",
+   "ping_ms": 10.5,
+   "connect_ms": 29.2,
+   "jitter_ms": 7.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.92.79",
+   "ping_ms": 14.5,
+   "connect_ms": 30.9,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.10.117",
+   "ping_ms": 15.9,
+   "connect_ms": 29.6,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.180",
+   "ping_ms": 13.5,
+   "connect_ms": 28.6,
+   "jitter_ms": 8.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.59.95",
+   "ping_ms": 11.8,
+   "connect_ms": 29.3,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.122.100",
+   "ping_ms": 11.9,
+   "connect_ms": 30.2,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.113.123",
+   "ping_ms": 9.5,
+   "connect_ms": 30.1,
+   "jitter_ms": 5.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.19.152",
+   "ping_ms": 11.4,
+   "connect_ms": 31.2,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.2.53",
+   "ping_ms": 13.2,
+   "connect_ms": 29.7,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.233.55",
+   "ping_ms": 13.6,
+   "connect_ms": 28.2,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.105.13",
+   "ping_ms": 11.6,
+   "connect_ms": 30.0,
+   "jitter_ms": 6.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.96.63",
+   "ping_ms": 11.1,
+   "connect_ms": 30.5,
+   "jitter_ms": 5.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.114.209",
+   "ping_ms": 15.9,
+   "connect_ms": 28.5,
+   "jitter_ms": 9.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.180.152",
+   "ping_ms": 13.8,
+   "connect_ms": 28.8,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.61.216",
+   "ping_ms": 11.6,
+   "connect_ms": 30.8,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.178",
+   "ping_ms": 18.4,
+   "connect_ms": 30.3,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.138.198",
+   "ping_ms": 12.1,
+   "connect_ms": 29.5,
+   "jitter_ms": 7.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.160",
+   "ping_ms": 14.7,
+   "connect_ms": 29.7,
+   "jitter_ms": 7.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.32.78",
+   "ping_ms": 13.0,
+   "connect_ms": 29.0,
+   "jitter_ms": 8.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.58.15",
+   "ping_ms": 12.5,
+   "connect_ms": 28.1,
+   "jitter_ms": 10.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.88.51",
+   "ping_ms": 15.1,
+   "connect_ms": 28.7,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.248.115",
+   "ping_ms": 17.1,
+   "connect_ms": 32.9,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.45.209",
+   "ping_ms": 16.1,
+   "connect_ms": 27.9,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.10.207",
+   "ping_ms": 15.7,
+   "connect_ms": 26.7,
+   "jitter_ms": 13.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.142",
+   "ping_ms": 11.1,
+   "connect_ms": 27.7,
+   "jitter_ms": 11.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.123.109",
+   "ping_ms": 11.2,
+   "connect_ms": 28.2,
+   "jitter_ms": 11.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.192.187",
+   "ping_ms": 10.6,
+   "connect_ms": 30.9,
+   "jitter_ms": 5.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.13.45",
+   "ping_ms": 14.4,
+   "connect_ms": 30.6,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.87.22",
+   "ping_ms": 13.8,
+   "connect_ms": 32.1,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.19.115",
+   "ping_ms": 13.9,
+   "connect_ms": 27.4,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.213.94",
+   "ping_ms": 16.8,
+   "connect_ms": 29.9,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.100.209",
+   "ping_ms": 12.3,
+   "connect_ms": 30.4,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.208.110",
+   "ping_ms": 12.8,
+   "connect_ms": 31.6,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.59.204",
+   "ping_ms": 21.6,
+   "connect_ms": 30.3,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.108.22",
+   "ping_ms": 13.7,
+   "connect_ms": 30.7,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.43.181",
+   "ping_ms": 12.3,
+   "connect_ms": 28.5,
+   "jitter_ms": 10.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.247.220",
+   "ping_ms": 15.4,
+   "connect_ms": 30.8,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.17.153",
+   "ping_ms": 14.4,
+   "connect_ms": 32.4,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.10.58",
+   "ping_ms": 12.8,
+   "connect_ms": 32.0,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.126.247",
+   "ping_ms": 11.0,
+   "connect_ms": 30.5,
+   "jitter_ms": 7.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.43.107",
+   "ping_ms": 14.1,
+   "connect_ms": 30.2,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.70.44",
+   "ping_ms": 13.3,
+   "connect_ms": 28.4,
+   "jitter_ms": 11.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.164",
+   "ping_ms": 13.6,
+   "connect_ms": 31.3,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.46.189",
+   "ping_ms": 12.9,
+   "connect_ms": 30.1,
+   "jitter_ms": 8.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.246",
+   "ping_ms": 12.0,
+   "connect_ms": 29.5,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.120",
+   "ping_ms": 15.4,
+   "connect_ms": 31.7,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.253.36",
+   "ping_ms": 11.5,
+   "connect_ms": 30.4,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.194.223",
+   "ping_ms": 10.7,
+   "connect_ms": 30.2,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.3.18",
+   "ping_ms": 13.3,
+   "connect_ms": 30.6,
+   "jitter_ms": 8.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.18.64",
+   "ping_ms": 11.8,
+   "connect_ms": 29.2,
+   "jitter_ms": 10.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.121.157",
+   "ping_ms": 16.7,
+   "connect_ms": 27.1,
+   "jitter_ms": 15.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.148.190",
+   "ping_ms": 19.3,
+   "connect_ms": 31.7,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.110.147",
+   "ping_ms": 12.8,
+   "connect_ms": 33.0,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.196.21",
+   "ping_ms": 13.3,
+   "connect_ms": 31.8,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.141",
+   "ping_ms": 60.7,
+   "connect_ms": 29.8,
+   "jitter_ms": 10.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.8.134",
+   "ping_ms": 12.7,
+   "connect_ms": 28.3,
+   "jitter_ms": 13.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.219.143",
+   "ping_ms": 17.5,
+   "connect_ms": 31.0,
+   "jitter_ms": 8.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.70",
+   "ping_ms": 41.4,
+   "connect_ms": 32.7,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.49.204",
+   "ping_ms": 13.6,
+   "connect_ms": 31.5,
+   "jitter_ms": 7.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.146.64",
+   "ping_ms": 11.6,
+   "connect_ms": 31.3,
+   "jitter_ms": 7.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.13.215",
+   "ping_ms": 13.0,
+   "connect_ms": 31.5,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.43.12",
+   "ping_ms": 13.5,
+   "connect_ms": 31.3,
+   "jitter_ms": 8.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "173.245.59.172",
+   "ping_ms": 11.7,
+   "connect_ms": 27.0,
+   "jitter_ms": 16.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.114.240",
+   "ping_ms": 11.8,
+   "connect_ms": 31.6,
+   "jitter_ms": 7.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.51.20",
+   "ping_ms": 11.5,
+   "connect_ms": 29.1,
+   "jitter_ms": 12.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.249.108",
+   "ping_ms": 12.1,
+   "connect_ms": 31.3,
+   "jitter_ms": 8.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.112.241",
+   "ping_ms": 12.9,
+   "connect_ms": 30.6,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.92.148",
+   "ping_ms": 12.4,
+   "connect_ms": 31.0,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.206.107",
+   "ping_ms": 13.4,
+   "connect_ms": 31.3,
+   "jitter_ms": 8.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.122.212",
+   "ping_ms": 21.7,
+   "connect_ms": 30.0,
+   "jitter_ms": 11.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.244.216",
+   "ping_ms": 14.0,
+   "connect_ms": 25.1,
+   "jitter_ms": 21.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.223.254",
+   "ping_ms": 11.2,
+   "connect_ms": 30.6,
+   "jitter_ms": 10.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.52.62",
+   "ping_ms": 16.3,
+   "connect_ms": 31.9,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.115.61",
+   "ping_ms": 11.6,
+   "connect_ms": 27.9,
+   "jitter_ms": 15.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.209.246",
+   "ping_ms": 13.8,
+   "connect_ms": 28.4,
+   "jitter_ms": 14.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.121.234",
+   "ping_ms": 10.7,
+   "connect_ms": 31.9,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.31.201",
+   "ping_ms": 10.2,
+   "connect_ms": 33.1,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.69.19",
+   "ping_ms": 15.3,
+   "connect_ms": 32.3,
+   "jitter_ms": 7.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.41.60",
+   "ping_ms": 11.1,
+   "connect_ms": 32.2,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.120.222",
+   "ping_ms": 14.8,
+   "connect_ms": 31.1,
+   "jitter_ms": 10.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.93",
+   "ping_ms": 11.8,
+   "connect_ms": 32.4,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.142",
+   "ping_ms": 13.1,
+   "connect_ms": 31.0,
+   "jitter_ms": 10.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.2.239",
+   "ping_ms": 15.1,
+   "connect_ms": 31.4,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.223.163",
+   "ping_ms": 11.6,
+   "connect_ms": 25.5,
+   "jitter_ms": 21.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.204.175",
+   "ping_ms": 13.3,
+   "connect_ms": 31.7,
+   "jitter_ms": 9.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.193.215",
+   "ping_ms": 14.2,
+   "connect_ms": 29.9,
+   "jitter_ms": 13.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.115.111",
+   "ping_ms": 15.6,
+   "connect_ms": 28.5,
+   "jitter_ms": 16.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.121.76",
+   "ping_ms": 14.3,
+   "connect_ms": 32.2,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.19.43.15",
+   "ping_ms": 9.2,
+   "connect_ms": 32.0,
+   "jitter_ms": 9.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.209.114",
+   "ping_ms": 10.0,
+   "connect_ms": 30.0,
+   "jitter_ms": 13.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.176.176",
+   "ping_ms": 11.9,
+   "connect_ms": 31.6,
+   "jitter_ms": 10.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.122.60",
+   "ping_ms": 14.8,
+   "connect_ms": 30.3,
+   "jitter_ms": 13.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.122.155",
+   "ping_ms": 12.5,
+   "connect_ms": 30.9,
+   "jitter_ms": 12.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.121.105",
+   "ping_ms": 11.2,
+   "connect_ms": 30.6,
+   "jitter_ms": 13.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.116.211",
+   "ping_ms": 12.1,
+   "connect_ms": 31.3,
+   "jitter_ms": 12.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.188",
+   "ping_ms": 13.1,
+   "connect_ms": 32.5,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.67.89",
+   "ping_ms": 14.1,
+   "connect_ms": 34.5,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.117.196",
+   "ping_ms": 13.4,
+   "connect_ms": 31.7,
+   "jitter_ms": 11.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.16.233.148",
+   "ping_ms": 13.4,
+   "connect_ms": 32.8,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.113.46",
+   "ping_ms": 13.3,
+   "connect_ms": 32.0,
+   "jitter_ms": 12.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.17.134.203",
+   "ping_ms": 14.2,
+   "connect_ms": 32.1,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.114.142",
+   "ping_ms": 13.3,
+   "connect_ms": 29.6,
+   "jitter_ms": 18.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.247.46",
+   "ping_ms": 11.9,
+   "connect_ms": 29.0,
+   "jitter_ms": 19.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.150",
+   "ping_ms": 13.8,
+   "connect_ms": 33.1,
+   "jitter_ms": 11.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.246.136",
+   "ping_ms": 11.4,
+   "connect_ms": 31.1,
+   "jitter_ms": 15.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.207",
+   "ping_ms": 39.5,
+   "connect_ms": 32.9,
+   "jitter_ms": 14.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.54.199",
+   "ping_ms": 13.9,
+   "connect_ms": 34.3,
+   "jitter_ms": 11.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.20.44.202",
+   "ping_ms": 16.3,
+   "connect_ms": 34.0,
+   "jitter_ms": 12.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.219.16",
+   "ping_ms": 11.3,
+   "connect_ms": 33.9,
+   "jitter_ms": 12.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.18.82.83",
+   "ping_ms": 13.6,
+   "connect_ms": 37.3,
+   "jitter_ms": 8.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.247.156",
+   "ping_ms": 10.4,
+   "connect_ms": 38.8,
+   "jitter_ms": 8.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "141.101.113.103",
+   "ping_ms": 11.7,
+   "connect_ms": 34.4,
+   "jitter_ms": 18.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.37",
+   "ping_ms": 13.3,
+   "connect_ms": 32.9,
+   "jitter_ms": 22.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.33",
+   "ping_ms": 45.1,
+   "connect_ms": 37.6,
+   "jitter_ms": 13.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.115",
+   "ping_ms": 20.5,
+   "connect_ms": 43.1,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.10",
+   "ping_ms": 13.8,
+   "connect_ms": 36.6,
+   "jitter_ms": 16.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.212",
+   "ping_ms": 19.9,
+   "connect_ms": 43.2,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.171",
+   "ping_ms": 10.9,
+   "connect_ms": 33.9,
+   "jitter_ms": 22.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.206",
+   "ping_ms": 13.7,
+   "connect_ms": 37.6,
+   "jitter_ms": 16.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "108.162.198.76",
+   "ping_ms": 14.5,
+   "connect_ms": 29.9,
+   "jitter_ms": 31.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.27",
+   "ping_ms": 19.3,
+   "connect_ms": 31.7,
+   "jitter_ms": 29.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.96",
+   "ping_ms": 10.8,
+   "connect_ms": 31.8,
+   "jitter_ms": 30.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.2",
+   "ping_ms": 23.4,
+   "connect_ms": 41.7,
+   "jitter_ms": 11.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.72",
+   "ping_ms": 24.1,
+   "connect_ms": 42.1,
+   "jitter_ms": 11.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.242",
+   "ping_ms": 50.1,
+   "connect_ms": 32.9,
+   "jitter_ms": 30.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.99.41",
+   "ping_ms": 17.1,
+   "connect_ms": 34.1,
+   "jitter_ms": 28.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.180.206",
+   "ping_ms": 15.6,
+   "connect_ms": 40.6,
+   "jitter_ms": 15.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.156.216",
+   "ping_ms": 21.6,
+   "connect_ms": 36.6,
+   "jitter_ms": 23.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.162",
+   "ping_ms": 47.6,
+   "connect_ms": 30.4,
+   "jitter_ms": 36.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.138",
+   "ping_ms": 19.6,
+   "connect_ms": 43.0,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.61.88",
+   "ping_ms": 22.1,
+   "connect_ms": 46.2,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.151",
+   "ping_ms": 21.8,
+   "connect_ms": 43.2,
+   "jitter_ms": 11.5,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.118",
+   "ping_ms": 54.4,
+   "connect_ms": 29.5,
+   "jitter_ms": 39.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.165.2",
+   "ping_ms": 14.4,
+   "connect_ms": 42.5,
+   "jitter_ms": 14.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.193",
+   "ping_ms": 19.3,
+   "connect_ms": 44.5,
+   "jitter_ms": 10.9,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.97.30",
+   "ping_ms": 14.7,
+   "connect_ms": 36.6,
+   "jitter_ms": 28.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.6",
+   "ping_ms": 12.0,
+   "connect_ms": 33.4,
+   "jitter_ms": 35.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.142",
+   "ping_ms": 21.2,
+   "connect_ms": 45.8,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.8",
+   "ping_ms": 18.7,
+   "connect_ms": 48.3,
+   "jitter_ms": 8.8,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.60",
+   "ping_ms": 23.5,
+   "connect_ms": 46.4,
+   "jitter_ms": 13.0,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.80",
+   "ping_ms": 23.2,
+   "connect_ms": 47.9,
+   "jitter_ms": 10.2,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.224",
+   "ping_ms": 21.1,
+   "connect_ms": 47.2,
+   "jitter_ms": 11.5,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.143",
+   "ping_ms": 21.1,
+   "connect_ms": 47.4,
+   "jitter_ms": 11.8,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.247.75",
+   "ping_ms": 11.5,
+   "connect_ms": 30.6,
+   "jitter_ms": 45.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.131",
+   "ping_ms": 21.4,
+   "connect_ms": 47.3,
+   "jitter_ms": 14.9,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.248",
+   "ping_ms": 20.8,
+   "connect_ms": 41.9,
+   "jitter_ms": 25.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.55",
+   "ping_ms": 18.9,
+   "connect_ms": 53.1,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.204.181",
+   "ping_ms": 17.2,
+   "connect_ms": 49.7,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.88",
+   "ping_ms": 19.5,
+   "connect_ms": 49.5,
+   "jitter_ms": 11.5,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "103.31.4.210",
+   "ping_ms": 18.7,
+   "connect_ms": 50.2,
+   "jitter_ms": 10.4,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.212",
+   "ping_ms": 21.0,
+   "connect_ms": 49.4,
+   "jitter_ms": 12.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.246.217",
+   "ping_ms": 58.7,
+   "connect_ms": 46.5,
+   "jitter_ms": 22.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.253",
+   "ping_ms": 19.6,
+   "connect_ms": 51.1,
+   "jitter_ms": 13.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.94",
+   "ping_ms": 21.1,
+   "connect_ms": 53.6,
+   "jitter_ms": 9.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.112.198",
+   "ping_ms": 15.7,
+   "connect_ms": 51.9,
+   "jitter_ms": 14.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.76",
+   "ping_ms": 15.5,
+   "connect_ms": 34.3,
+   "jitter_ms": 53.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "198.41.218.149",
+   "ping_ms": 27.8,
+   "connect_ms": 58.8,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "LAX",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.50",
+   "ping_ms": 19.2,
+   "connect_ms": 43.1,
+   "jitter_ms": 36.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.16.148",
+   "ping_ms": 18.2,
+   "connect_ms": 49.0,
+   "jitter_ms": 25.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.131.240",
+   "ping_ms": 19.3,
+   "connect_ms": 51.5,
+   "jitter_ms": 21.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.83",
+   "ping_ms": 21.4,
+   "connect_ms": 51.5,
+   "jitter_ms": 23.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.145",
+   "ping_ms": 21.0,
+   "connect_ms": 55.3,
+   "jitter_ms": 15.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.197.68",
+   "ping_ms": 11.3,
+   "connect_ms": 49.6,
+   "jitter_ms": 27.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.146",
+   "ping_ms": 22.2,
+   "connect_ms": 49.0,
+   "jitter_ms": 30.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.134.71",
+   "ping_ms": 15.1,
+   "connect_ms": 51.3,
+   "jitter_ms": 26.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.150",
+   "ping_ms": 18.8,
+   "connect_ms": 39.0,
+   "jitter_ms": 51.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.48.21",
+   "ping_ms": 20.3,
+   "connect_ms": 56.0,
+   "jitter_ms": 18.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.246.38",
+   "ping_ms": 21.0,
+   "connect_ms": 36.4,
+   "jitter_ms": 58.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.66.145.92",
+   "ping_ms": 10.1,
+   "connect_ms": 53.7,
+   "jitter_ms": 24.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.163.203",
+   "ping_ms": 13.0,
+   "connect_ms": 61.4,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.232",
+   "ping_ms": 20.6,
+   "connect_ms": 29.2,
+   "jitter_ms": 75.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.210.7",
+   "ping_ms": 11.6,
+   "connect_ms": 53.6,
+   "jitter_ms": 28.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.231.16",
+   "ping_ms": 12.5,
+   "connect_ms": 47.4,
+   "jitter_ms": 41.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.96.35",
+   "ping_ms": 20.9,
+   "connect_ms": 45.7,
+   "jitter_ms": 45.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.244.20",
+   "ping_ms": 58.2,
+   "connect_ms": 31.9,
+   "jitter_ms": 73.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.145.55",
+   "ping_ms": 16.9,
+   "connect_ms": 53.9,
+   "jitter_ms": 29.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.244.1",
+   "ping_ms": 77.5,
+   "connect_ms": 36.8,
+   "jitter_ms": 64.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.146.123",
+   "ping_ms": 16.7,
+   "connect_ms": 62.1,
+   "jitter_ms": 14.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.156.228",
+   "ping_ms": 17.4,
+   "connect_ms": 61.3,
+   "jitter_ms": 17.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.82.93",
+   "ping_ms": 11.9,
+   "connect_ms": 64.1,
+   "jitter_ms": 12.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.49.27",
+   "ping_ms": 12.6,
+   "connect_ms": 54.2,
+   "jitter_ms": 33.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.34.58",
+   "ping_ms": 14.1,
+   "connect_ms": 56.7,
+   "jitter_ms": 29.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.143.242",
+   "ping_ms": 16.4,
+   "connect_ms": 61.5,
+   "jitter_ms": 19.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.109",
+   "ping_ms": 15.8,
+   "connect_ms": 55.4,
+   "jitter_ms": 32.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.247.183",
+   "ping_ms": 19.8,
+   "connect_ms": 52.0,
+   "jitter_ms": 40.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.55",
+   "ping_ms": 17.1,
+   "connect_ms": 54.2,
+   "jitter_ms": 36.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.49.231",
+   "ping_ms": 21.3,
+   "connect_ms": 65.3,
+   "jitter_ms": 14.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.233.188",
+   "ping_ms": 12.1,
+   "connect_ms": 64.7,
+   "jitter_ms": 16.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.136.235",
+   "ping_ms": 12.7,
+   "connect_ms": 54.1,
+   "jitter_ms": 38.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.245.40",
+   "ping_ms": 18.6,
+   "connect_ms": 64.7,
+   "jitter_ms": 17.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.65.46.249",
+   "ping_ms": 11.9,
+   "connect_ms": 51.6,
+   "jitter_ms": 44.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.48.209",
+   "ping_ms": 17.1,
+   "connect_ms": 67.1,
+   "jitter_ms": 14.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.135.171",
+   "ping_ms": 17.2,
+   "connect_ms": 61.7,
+   "jitter_ms": 25.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.192.239",
+   "ping_ms": 18.3,
+   "connect_ms": 66.1,
+   "jitter_ms": 19.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.67.103.16",
+   "ping_ms": 15.5,
+   "connect_ms": 64.1,
+   "jitter_ms": 25.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.99.187",
+   "ping_ms": 15.8,
+   "connect_ms": 57.8,
+   "jitter_ms": 40.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.36.100",
+   "ping_ms": 12.3,
+   "connect_ms": 65.4,
+   "jitter_ms": 25.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.33.147",
+   "ping_ms": 18.5,
+   "connect_ms": 64.9,
+   "jitter_ms": 26.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.149.186",
+   "ping_ms": 16.9,
+   "connect_ms": 61.7,
+   "jitter_ms": 38.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.64.189.188",
+   "ping_ms": 19.5,
+   "connect_ms": 61.9,
+   "jitter_ms": 38.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.38",
+   "ping_ms": 23.8,
+   "connect_ms": 54.2,
+   "jitter_ms": 58.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.66.212.16",
+   "ping_ms": 19.4,
+   "connect_ms": 71.1,
+   "jitter_ms": 25.3,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.66.194.204",
+   "ping_ms": 18.7,
+   "connect_ms": 71.1,
+   "jitter_ms": 27.4,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.19.231",
+   "ping_ms": 10.8,
+   "connect_ms": 61.9,
+   "jitter_ms": 48.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.98.144",
+   "ping_ms": 14.2,
+   "connect_ms": 64.6,
+   "jitter_ms": 44.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.224.72",
+   "ping_ms": 19.6,
+   "connect_ms": 71.1,
+   "jitter_ms": 41.0,
+   "loss": 0,
+   "colo": "ATL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.104.151",
+   "ping_ms": 39.2,
+   "connect_ms": 87.3,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.40.191",
+   "ping_ms": 24.0,
+   "connect_ms": 88.3,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.253.92",
+   "ping_ms": 13.5,
+   "connect_ms": 87.6,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "188.114.99.174",
+   "ping_ms": 12.8,
+   "connect_ms": 69.4,
+   "jitter_ms": 48.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.54.16",
+   "ping_ms": 24.4,
+   "connect_ms": 88.8,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.49.185",
+   "ping_ms": 23.5,
+   "connect_ms": 88.1,
+   "jitter_ms": 12.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.145.57",
+   "ping_ms": 22.5,
+   "connect_ms": 89.6,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.175.139",
+   "ping_ms": 36.7,
+   "connect_ms": 88.9,
+   "jitter_ms": 11.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.215.81",
+   "ping_ms": 10.6,
+   "connect_ms": 88.2,
+   "jitter_ms": 13.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.38.12",
+   "ping_ms": 37.1,
+   "connect_ms": 89.7,
+   "jitter_ms": 10.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.155.104",
+   "ping_ms": 13.5,
+   "connect_ms": 89.2,
+   "jitter_ms": 12.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.124.222",
+   "ping_ms": 11.0,
+   "connect_ms": 89.3,
+   "jitter_ms": 13.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.16.46",
+   "ping_ms": 12.6,
+   "connect_ms": 89.4,
+   "jitter_ms": 13.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.71",
+   "ping_ms": 13.9,
+   "connect_ms": 62.1,
+   "jitter_ms": 72.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.78",
+   "ping_ms": 10.2,
+   "connect_ms": 87.0,
+   "jitter_ms": 31.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.86",
+   "ping_ms": 16.4,
+   "connect_ms": 87.0,
+   "jitter_ms": 33.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.25.130",
+   "ping_ms": 16.0,
+   "connect_ms": 87.1,
+   "jitter_ms": 35.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.227.242",
+   "ping_ms": 18.5,
+   "connect_ms": 83.8,
+   "jitter_ms": 48.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.88",
+   "ping_ms": 13.3,
+   "connect_ms": 83.4,
+   "jitter_ms": 49.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.69.51",
+   "ping_ms": 27.4,
+   "connect_ms": 84.9,
+   "jitter_ms": 47.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.98.50",
+   "ping_ms": 15.7,
+   "connect_ms": 83.9,
+   "jitter_ms": 49.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.109.67",
+   "ping_ms": 27.4,
+   "connect_ms": 84.0,
+   "jitter_ms": 50.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.48.186",
+   "ping_ms": 11.7,
+   "connect_ms": 87.8,
+   "jitter_ms": 52.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.53.211",
+   "ping_ms": 24.2,
+   "connect_ms": 88.1,
+   "jitter_ms": 54.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.114.91",
+   "ping_ms": 24.7,
+   "connect_ms": 91.1,
+   "jitter_ms": 48.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.161.163",
+   "ping_ms": 25.0,
+   "connect_ms": 88.0,
+   "jitter_ms": 57.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.50.32",
+   "ping_ms": 22.8,
+   "connect_ms": 90.4,
+   "jitter_ms": 55.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.67.26",
+   "ping_ms": 22.8,
+   "connect_ms": 90.5,
+   "jitter_ms": 55.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.49.16",
+   "ping_ms": 38.1,
+   "connect_ms": 92.0,
+   "jitter_ms": 52.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.79.19",
+   "ping_ms": 12.0,
+   "connect_ms": 89.8,
+   "jitter_ms": 57.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.124.117",
+   "ping_ms": 24.7,
+   "connect_ms": 91.6,
+   "jitter_ms": 53.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.51.178",
+   "ping_ms": 12.1,
+   "connect_ms": 92.3,
+   "jitter_ms": 52.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "190.93.245.137",
+   "ping_ms": 11.4,
+   "connect_ms": 84.2,
+   "jitter_ms": 69.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.49.127",
+   "ping_ms": 14.3,
+   "connect_ms": 92.3,
+   "jitter_ms": 53.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.226.174",
+   "ping_ms": 23.4,
+   "connect_ms": 90.7,
+   "jitter_ms": 56.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.99.18",
+   "ping_ms": 21.3,
+   "connect_ms": 92.7,
+   "jitter_ms": 53.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.173.67",
+   "ping_ms": 19.5,
+   "connect_ms": 96.1,
+   "jitter_ms": 46.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.14.119",
+   "ping_ms": 31.4,
+   "connect_ms": 98.0,
+   "jitter_ms": 46.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.12.164",
+   "ping_ms": 9.7,
+   "connect_ms": 98.7,
+   "jitter_ms": 46.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.42.125",
+   "ping_ms": 26.9,
+   "connect_ms": 82.5,
+   "jitter_ms": 87.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.235.253",
+   "ping_ms": 41.2,
+   "connect_ms": 82.8,
+   "jitter_ms": 90.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.97.129",
+   "ping_ms": 16.0,
+   "connect_ms": 81.7,
+   "jitter_ms": 93.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.161.184",
+   "ping_ms": 16.1,
+   "connect_ms": 132.2,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.40.37",
+   "ping_ms": 11.9,
+   "connect_ms": 133.2,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.82.124",
+   "ping_ms": 32.0,
+   "connect_ms": 133.5,
+   "jitter_ms": 8.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.62.22",
+   "ping_ms": 13.3,
+   "connect_ms": 133.1,
+   "jitter_ms": 10.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.17.214",
+   "ping_ms": 17.8,
+   "connect_ms": 133.2,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.27.63",
+   "ping_ms": 48.2,
+   "connect_ms": 132.9,
+   "jitter_ms": 11.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.175.40",
+   "ping_ms": 32.3,
+   "connect_ms": 132.9,
+   "jitter_ms": 12.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.175.81",
+   "ping_ms": 10.1,
+   "connect_ms": 133.4,
+   "jitter_ms": 11.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.175.124",
+   "ping_ms": 35.0,
+   "connect_ms": 133.2,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.92.48",
+   "ping_ms": 21.1,
+   "connect_ms": 133.9,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.80.68",
+   "ping_ms": 31.3,
+   "connect_ms": 133.6,
+   "jitter_ms": 12.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.229.226",
+   "ping_ms": 35.0,
+   "connect_ms": 133.6,
+   "jitter_ms": 12.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.130.201",
+   "ping_ms": 33.2,
+   "connect_ms": 133.7,
+   "jitter_ms": 12.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.8.45",
+   "ping_ms": 18.9,
+   "connect_ms": 133.4,
+   "jitter_ms": 13.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.22.135",
+   "ping_ms": 21.6,
+   "connect_ms": 133.9,
+   "jitter_ms": 13.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.175.207",
+   "ping_ms": 21.1,
+   "connect_ms": 134.9,
+   "jitter_ms": 12.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.167.72",
+   "ping_ms": 10.4,
+   "connect_ms": 133.5,
+   "jitter_ms": 15.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.232.128",
+   "ping_ms": 11.6,
+   "connect_ms": 135.1,
+   "jitter_ms": 14.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.80",
+   "ping_ms": 35.2,
+   "connect_ms": 133.5,
+   "jitter_ms": 17.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.101.186",
+   "ping_ms": 12.7,
+   "connect_ms": 135.8,
+   "jitter_ms": 15.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.175.237",
+   "ping_ms": 24.0,
+   "connect_ms": 125.1,
+   "jitter_ms": 39.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.112.203",
+   "ping_ms": 20.1,
+   "connect_ms": 126.1,
+   "jitter_ms": 37.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.145.92",
+   "ping_ms": 13.4,
+   "connect_ms": 138.0,
+   "jitter_ms": 14.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.125.16",
+   "ping_ms": 33.1,
+   "connect_ms": 127.3,
+   "jitter_ms": 35.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.139.97",
+   "ping_ms": 23.3,
+   "connect_ms": 126.7,
+   "jitter_ms": 39.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.112.131",
+   "ping_ms": 18.7,
+   "connect_ms": 128.5,
+   "jitter_ms": 35.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.165.98",
+   "ping_ms": 25.0,
+   "connect_ms": 138.7,
+   "jitter_ms": 15.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.243.129",
+   "ping_ms": 24.1,
+   "connect_ms": 124.9,
+   "jitter_ms": 43.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.43.23",
+   "ping_ms": 11.8,
+   "connect_ms": 126.9,
+   "jitter_ms": 41.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.194.229",
+   "ping_ms": 21.7,
+   "connect_ms": 128.1,
+   "jitter_ms": 39.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.9.101",
+   "ping_ms": 31.3,
+   "connect_ms": 129.3,
+   "jitter_ms": 36.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.41.248",
+   "ping_ms": 18.4,
+   "connect_ms": 127.4,
+   "jitter_ms": 40.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.7.217",
+   "ping_ms": 31.7,
+   "connect_ms": 129.1,
+   "jitter_ms": 38.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.70.45",
+   "ping_ms": 18.3,
+   "connect_ms": 130.5,
+   "jitter_ms": 37.5,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "108.162.195.204",
+   "ping_ms": 33.5,
+   "connect_ms": 131.0,
+   "jitter_ms": 38.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.90",
+   "ping_ms": 29.4,
+   "connect_ms": 143.2,
+   "jitter_ms": 16.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.88.111",
+   "ping_ms": 11.6,
+   "connect_ms": 147.1,
+   "jitter_ms": 19.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.68.121",
+   "ping_ms": 12.3,
+   "connect_ms": 147.2,
+   "jitter_ms": 19.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.64.133",
+   "ping_ms": 11.4,
+   "connect_ms": 146.7,
+   "jitter_ms": 21.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.194.64",
+   "ping_ms": 8.7,
+   "connect_ms": 147.3,
+   "jitter_ms": 21.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.40.84",
+   "ping_ms": 22.7,
+   "connect_ms": 148.3,
+   "jitter_ms": 21.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.96.209",
+   "ping_ms": 17.2,
+   "connect_ms": 147.0,
+   "jitter_ms": 23.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.192.3",
+   "ping_ms": 13.3,
+   "connect_ms": 133.7,
+   "jitter_ms": 50.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.97.40",
+   "ping_ms": 14.2,
+   "connect_ms": 148.4,
+   "jitter_ms": 21.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.228.134",
+   "ping_ms": 23.8,
+   "connect_ms": 131.8,
+   "jitter_ms": 55.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.75.43",
+   "ping_ms": 21.7,
+   "connect_ms": 149.5,
+   "jitter_ms": 20.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.230.187",
+   "ping_ms": 13.9,
+   "connect_ms": 147.4,
+   "jitter_ms": 24.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.42.101",
+   "ping_ms": 12.3,
+   "connect_ms": 133.8,
+   "jitter_ms": 52.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.62.71",
+   "ping_ms": 14.7,
+   "connect_ms": 133.4,
+   "jitter_ms": 53.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.138.115",
+   "ping_ms": 39.4,
+   "connect_ms": 132.7,
+   "jitter_ms": 54.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.47.151",
+   "ping_ms": 9.2,
+   "connect_ms": 150.5,
+   "jitter_ms": 19.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "108.162.193.28",
+   "ping_ms": 26.1,
+   "connect_ms": 148.0,
+   "jitter_ms": 24.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.233.166",
+   "ping_ms": 12.0,
+   "connect_ms": 134.5,
+   "jitter_ms": 51.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.140.205",
+   "ping_ms": 11.8,
+   "connect_ms": 133.2,
+   "jitter_ms": 54.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.121.125",
+   "ping_ms": 12.1,
+   "connect_ms": 132.7,
+   "jitter_ms": 56.2,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.10.235",
+   "ping_ms": 29.8,
+   "connect_ms": 149.4,
+   "jitter_ms": 23.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.243.153",
+   "ping_ms": 11.9,
+   "connect_ms": 147.5,
+   "jitter_ms": 27.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.135.188",
+   "ping_ms": 12.0,
+   "connect_ms": 147.8,
+   "jitter_ms": 26.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.24.204.223",
+   "ping_ms": 32.4,
+   "connect_ms": 132.6,
+   "jitter_ms": 57.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.95",
+   "ping_ms": 15.3,
+   "connect_ms": 135.7,
+   "jitter_ms": 51.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.68.26",
+   "ping_ms": 11.6,
+   "connect_ms": 135.9,
+   "jitter_ms": 52.0,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.190.211",
+   "ping_ms": 10.1,
+   "connect_ms": 148.9,
+   "jitter_ms": 28.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "108.162.192.146",
+   "ping_ms": 13.2,
+   "connect_ms": 142.4,
+   "jitter_ms": 43.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.123.136",
+   "ping_ms": 42.8,
+   "connect_ms": 151.9,
+   "jitter_ms": 25.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.26.4.206",
+   "ping_ms": 22.9,
+   "connect_ms": 150.2,
+   "jitter_ms": 31.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.67.199",
+   "ping_ms": 21.5,
+   "connect_ms": 144.8,
+   "jitter_ms": 43.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.192.246",
+   "ping_ms": 21.0,
+   "connect_ms": 152.4,
+   "jitter_ms": 30.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.25.97.160",
+   "ping_ms": 49.9,
+   "connect_ms": 145.8,
+   "jitter_ms": 45.7,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.36.131",
+   "ping_ms": 42.9,
+   "connect_ms": 151.3,
+   "jitter_ms": 36.8,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.27.60.17",
+   "ping_ms": 36.1,
+   "connect_ms": 149.3,
+   "jitter_ms": 43.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.21.107.60",
+   "ping_ms": 79.5,
+   "connect_ms": 132.1,
+   "jitter_ms": 136.3,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.248",
+   "ping_ms": 99.9,
+   "connect_ms": 205.3,
+   "jitter_ms": 13.4,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.106",
+   "ping_ms": 102.4,
+   "connect_ms": 209.1,
+   "jitter_ms": 14.9,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.36",
+   "ping_ms": 108.0,
+   "connect_ms": 203.9,
+   "jitter_ms": 27.8,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.140",
+   "ping_ms": 103.3,
+   "connect_ms": 203.9,
+   "jitter_ms": 29.8,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.119",
+   "ping_ms": 101.2,
+   "connect_ms": 204.7,
+   "jitter_ms": 31.9,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.178",
+   "ping_ms": 98.0,
+   "connect_ms": 206.5,
+   "jitter_ms": 28.8,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.193",
+   "ping_ms": 104.9,
+   "connect_ms": 209.0,
+   "jitter_ms": 24.0,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.186",
+   "ping_ms": 101.2,
+   "connect_ms": 206.5,
+   "jitter_ms": 29.2,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.226",
+   "ping_ms": 100.0,
+   "connect_ms": 210.5,
+   "jitter_ms": 23.8,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.18",
+   "ping_ms": 102.0,
+   "connect_ms": 210.5,
+   "jitter_ms": 27.4,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.148",
+   "ping_ms": 100.5,
+   "connect_ms": 212.7,
+   "jitter_ms": 25.6,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.247",
+   "ping_ms": 98.4,
+   "connect_ms": 209.7,
+   "jitter_ms": 35.3,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.25",
+   "ping_ms": 110.3,
+   "connect_ms": 204.1,
+   "jitter_ms": 51.7,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.68",
+   "ping_ms": 110.8,
+   "connect_ms": 202.3,
+   "jitter_ms": 55.6,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.90",
+   "ping_ms": 105.2,
+   "connect_ms": 206.1,
+   "jitter_ms": 50.3,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.227",
+   "ping_ms": 104.4,
+   "connect_ms": 208.0,
+   "jitter_ms": 51.9,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "162.159.160.46",
+   "ping_ms": 103.0,
+   "connect_ms": 212.1,
+   "jitter_ms": 52.3,
+   "loss": 0,
+   "colo": "DUB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "172.65.249.76",
+   "ping_ms": 17.6,
+   "connect_ms": 320.0,
+   "jitter_ms": 5.9,
+   "loss": 0,
+   "colo": "MAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  }
+ ]
+}
