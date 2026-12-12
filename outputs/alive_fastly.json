@@ -1,0 +1,5932 @@
+{
+ "scanned_at": "2026-12-12T09:25:35+00:00",
+ "vantage": "github-actions",
+ "port": 443,
+ "tested": 1560,
+ "alive": 493,
+ "verified": 493,
+ "seeds": 0,
+ "failures": {
+  "timeout": 918,
+  "rst": 136,
+  "refused": 13
+ },
+ "ips": [
+  {
+   "ip": "167.82.103.200",
+   "ping_ms": 7.1,
+   "connect_ms": 12.5,
+   "jitter_ms": 0.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.9.95",
+   "ping_ms": 5.1,
+   "connect_ms": 12.6,
+   "jitter_ms": 0.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.97.54",
+   "ping_ms": 6.2,
+   "connect_ms": 12.4,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.67.235",
+   "ping_ms": 6.2,
+   "connect_ms": 12.1,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.184.183",
+   "ping_ms": 6.4,
+   "connect_ms": 12.2,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.32.130",
+   "ping_ms": 7.2,
+   "connect_ms": 12.0,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.56.22",
+   "ping_ms": 5.8,
+   "connect_ms": 11.9,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.247.232",
+   "ping_ms": 10.0,
+   "connect_ms": 12.1,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.9.89",
+   "ping_ms": 5.4,
+   "connect_ms": 12.7,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.45.252",
+   "ping_ms": 7.0,
+   "connect_ms": 12.8,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.215.70",
+   "ping_ms": 5.6,
+   "connect_ms": 12.7,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.103.105",
+   "ping_ms": 6.3,
+   "connect_ms": 12.7,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.2.14",
+   "ping_ms": 5.2,
+   "connect_ms": 12.8,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.97.66",
+   "ping_ms": 10.3,
+   "connect_ms": 13.0,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.220.105",
+   "ping_ms": 6.8,
+   "connect_ms": 12.5,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.71.238",
+   "ping_ms": 5.8,
+   "connect_ms": 12.7,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.66.182",
+   "ping_ms": 7.5,
+   "connect_ms": 12.4,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.237.38",
+   "ping_ms": 6.4,
+   "connect_ms": 12.6,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.221.151",
+   "ping_ms": 5.9,
+   "connect_ms": 13.0,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.72.114",
+   "ping_ms": 9.3,
+   "connect_ms": 12.7,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.111.117",
+   "ping_ms": 5.1,
+   "connect_ms": 12.9,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.246.210",
+   "ping_ms": 6.4,
+   "connect_ms": 12.9,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.197.245",
+   "ping_ms": 6.1,
+   "connect_ms": 13.2,
+   "jitter_ms": 0.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.201.175",
+   "ping_ms": 5.9,
+   "connect_ms": 13.4,
+   "jitter_ms": 0.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.248.240",
+   "ping_ms": 6.8,
+   "connect_ms": 13.0,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.255.9",
+   "ping_ms": 12.2,
+   "connect_ms": 12.5,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.200.104",
+   "ping_ms": 6.2,
+   "connect_ms": 13.5,
+   "jitter_ms": 0.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.200.176",
+   "ping_ms": 6.5,
+   "connect_ms": 12.4,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.184.11",
+   "ping_ms": 6.9,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.210",
+   "ping_ms": 5.0,
+   "connect_ms": 13.5,
+   "jitter_ms": 0.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.190.87",
+   "ping_ms": 5.4,
+   "connect_ms": 13.1,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.172.197",
+   "ping_ms": 6.4,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.244.254",
+   "ping_ms": 8.5,
+   "connect_ms": 13.1,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.71.28",
+   "ping_ms": 5.3,
+   "connect_ms": 13.6,
+   "jitter_ms": 0.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.66.231",
+   "ping_ms": 5.6,
+   "connect_ms": 12.9,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.97.57",
+   "ping_ms": 14.3,
+   "connect_ms": 12.9,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.248.125",
+   "ping_ms": 5.2,
+   "connect_ms": 13.6,
+   "jitter_ms": 0.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.210.17",
+   "ping_ms": 5.2,
+   "connect_ms": 13.0,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.247.217",
+   "ping_ms": 5.9,
+   "connect_ms": 12.9,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.39.180",
+   "ping_ms": 6.6,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.111.202",
+   "ping_ms": 5.7,
+   "connect_ms": 13.6,
+   "jitter_ms": 0.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.32.184",
+   "ping_ms": 8.2,
+   "connect_ms": 13.5,
+   "jitter_ms": 0.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.62.188",
+   "ping_ms": 5.8,
+   "connect_ms": 13.1,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.245.59",
+   "ping_ms": 8.2,
+   "connect_ms": 13.6,
+   "jitter_ms": 0.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.38.234",
+   "ping_ms": 7.6,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.81",
+   "ping_ms": 5.8,
+   "connect_ms": 13.6,
+   "jitter_ms": 0.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.195.5",
+   "ping_ms": 20.2,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.96.47",
+   "ping_ms": 6.5,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.97.59",
+   "ping_ms": 6.1,
+   "connect_ms": 13.5,
+   "jitter_ms": 0.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.28.181",
+   "ping_ms": 5.4,
+   "connect_ms": 13.1,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.205.247",
+   "ping_ms": 6.3,
+   "connect_ms": 13.1,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.19.47",
+   "ping_ms": 10.9,
+   "connect_ms": 13.0,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.22.186",
+   "ping_ms": 9.2,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.108",
+   "ping_ms": 6.1,
+   "connect_ms": 12.6,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.8.96",
+   "ping_ms": 5.1,
+   "connect_ms": 12.8,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.63.5",
+   "ping_ms": 6.2,
+   "connect_ms": 12.8,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.200.87",
+   "ping_ms": 7.4,
+   "connect_ms": 13.7,
+   "jitter_ms": 0.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.62.19",
+   "ping_ms": 5.3,
+   "connect_ms": 13.4,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.38.82",
+   "ping_ms": 6.5,
+   "connect_ms": 12.8,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.31",
+   "ping_ms": 5.6,
+   "connect_ms": 12.4,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.203",
+   "ping_ms": 9.6,
+   "connect_ms": 13.1,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.63.250",
+   "ping_ms": 5.1,
+   "connect_ms": 12.9,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.79.77",
+   "ping_ms": 5.7,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.222.112",
+   "ping_ms": 7.3,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.72.41",
+   "ping_ms": 5.9,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.0.243",
+   "ping_ms": 6.0,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.249.215",
+   "ping_ms": 5.4,
+   "connect_ms": 13.6,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.206.56",
+   "ping_ms": 7.7,
+   "connect_ms": 12.7,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.55.131",
+   "ping_ms": 6.1,
+   "connect_ms": 13.2,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.212.121",
+   "ping_ms": 7.3,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.67.106",
+   "ping_ms": 5.8,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.39.192",
+   "ping_ms": 6.6,
+   "connect_ms": 13.4,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.28.42",
+   "ping_ms": 8.1,
+   "connect_ms": 13.2,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.214.53",
+   "ping_ms": 5.1,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.164",
+   "ping_ms": 7.6,
+   "connect_ms": 12.7,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.101.225",
+   "ping_ms": 6.4,
+   "connect_ms": 13.9,
+   "jitter_ms": 0.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.195",
+   "ping_ms": 8.0,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.2.8",
+   "ping_ms": 5.7,
+   "connect_ms": 13.6,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.69.137",
+   "ping_ms": 6.4,
+   "connect_ms": 12.7,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.241",
+   "ping_ms": 6.7,
+   "connect_ms": 13.3,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.98.224",
+   "ping_ms": 5.1,
+   "connect_ms": 13.9,
+   "jitter_ms": 0.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.34.99",
+   "ping_ms": 5.3,
+   "connect_ms": 13.7,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.77.195",
+   "ping_ms": 6.1,
+   "connect_ms": 12.1,
+   "jitter_ms": 4.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.200.33",
+   "ping_ms": 6.9,
+   "connect_ms": 12.6,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.131.151",
+   "ping_ms": 9.4,
+   "connect_ms": 13.2,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.5.215",
+   "ping_ms": 6.8,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.29.127",
+   "ping_ms": 5.8,
+   "connect_ms": 14.0,
+   "jitter_ms": 0.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.225",
+   "ping_ms": 5.0,
+   "connect_ms": 13.3,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.207.95",
+   "ping_ms": 5.4,
+   "connect_ms": 13.6,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.103.182",
+   "ping_ms": 5.6,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.5",
+   "ping_ms": 5.2,
+   "connect_ms": 12.8,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.204.123",
+   "ping_ms": 5.7,
+   "connect_ms": 12.1,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.7",
+   "ping_ms": 5.6,
+   "connect_ms": 13.4,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.98.115",
+   "ping_ms": 5.0,
+   "connect_ms": 13.4,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.32.167",
+   "ping_ms": 5.9,
+   "connect_ms": 13.5,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.175",
+   "ping_ms": 5.0,
+   "connect_ms": 13.7,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.234.43",
+   "ping_ms": 6.5,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.50.170",
+   "ping_ms": 5.4,
+   "connect_ms": 14.0,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.222.87",
+   "ping_ms": 5.7,
+   "connect_ms": 13.3,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.9.100",
+   "ping_ms": 5.0,
+   "connect_ms": 13.6,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.40.226",
+   "ping_ms": 5.3,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.55.48",
+   "ping_ms": 5.6,
+   "connect_ms": 13.6,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.74.190",
+   "ping_ms": 6.0,
+   "connect_ms": 13.4,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.118",
+   "ping_ms": 5.5,
+   "connect_ms": 13.7,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.37.141",
+   "ping_ms": 6.5,
+   "connect_ms": 13.2,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.205.94",
+   "ping_ms": 5.7,
+   "connect_ms": 13.7,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.23.129",
+   "ping_ms": 5.9,
+   "connect_ms": 13.9,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.70.164",
+   "ping_ms": 5.5,
+   "connect_ms": 12.9,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.24.155",
+   "ping_ms": 7.7,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.38.215",
+   "ping_ms": 6.0,
+   "connect_ms": 13.6,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.186.17",
+   "ping_ms": 5.1,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.86.169",
+   "ping_ms": 5.3,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.103.211",
+   "ping_ms": 6.7,
+   "connect_ms": 14.1,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.86.250",
+   "ping_ms": 5.7,
+   "connect_ms": 13.9,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.22.213",
+   "ping_ms": 7.8,
+   "connect_ms": 13.7,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.35.77",
+   "ping_ms": 5.1,
+   "connect_ms": 14.0,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.2.182",
+   "ping_ms": 5.1,
+   "connect_ms": 13.1,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.251.26",
+   "ping_ms": 9.9,
+   "connect_ms": 14.0,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.68",
+   "ping_ms": 6.1,
+   "connect_ms": 13.2,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.100.93",
+   "ping_ms": 6.9,
+   "connect_ms": 14.3,
+   "jitter_ms": 0.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.207.52",
+   "ping_ms": 5.3,
+   "connect_ms": 13.3,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.38.208",
+   "ping_ms": 5.7,
+   "connect_ms": 12.8,
+   "jitter_ms": 4.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.23.225",
+   "ping_ms": 6.8,
+   "connect_ms": 14.0,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.17.24",
+   "ping_ms": 6.3,
+   "connect_ms": 13.7,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.205.148",
+   "ping_ms": 5.8,
+   "connect_ms": 13.7,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.90",
+   "ping_ms": 29.8,
+   "connect_ms": 13.2,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.85.141",
+   "ping_ms": 5.6,
+   "connect_ms": 13.8,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.10.240",
+   "ping_ms": 5.6,
+   "connect_ms": 13.1,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "KRNT7300080",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.97.151",
+   "ping_ms": 6.4,
+   "connect_ms": 14.2,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.239.182",
+   "ping_ms": 5.8,
+   "connect_ms": 13.4,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.195.20",
+   "ping_ms": 5.8,
+   "connect_ms": 13.6,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.35.249",
+   "ping_ms": 5.4,
+   "connect_ms": 12.7,
+   "jitter_ms": 4.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.40.222",
+   "ping_ms": 5.4,
+   "connect_ms": 14.2,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.251.92",
+   "ping_ms": 16.1,
+   "connect_ms": 14.3,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.66.150",
+   "ping_ms": 5.8,
+   "connect_ms": 14.5,
+   "jitter_ms": 0.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.249.113",
+   "ping_ms": 6.4,
+   "connect_ms": 12.5,
+   "jitter_ms": 4.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.68.155",
+   "ping_ms": 5.9,
+   "connect_ms": 14.1,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.124.44",
+   "ping_ms": 8.7,
+   "connect_ms": 12.9,
+   "jitter_ms": 4.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.52.101",
+   "ping_ms": 5.0,
+   "connect_ms": 14.4,
+   "jitter_ms": 1.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.84.139",
+   "ping_ms": 6.8,
+   "connect_ms": 14.2,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.101.226",
+   "ping_ms": 5.5,
+   "connect_ms": 14.2,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.118",
+   "ping_ms": 5.6,
+   "connect_ms": 13.1,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.214.204",
+   "ping_ms": 6.7,
+   "connect_ms": 13.4,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.74.217",
+   "ping_ms": 6.9,
+   "connect_ms": 13.8,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.175.8",
+   "ping_ms": 5.8,
+   "connect_ms": 13.9,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.58.218",
+   "ping_ms": 5.1,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.66.156",
+   "ping_ms": 5.3,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.127.31",
+   "ping_ms": 9.2,
+   "connect_ms": 14.1,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.15.83",
+   "ping_ms": 9.9,
+   "connect_ms": 14.0,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.25.120",
+   "ping_ms": 13.1,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.17.158",
+   "ping_ms": 6.8,
+   "connect_ms": 14.3,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.59.89",
+   "ping_ms": 11.2,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.26.86",
+   "ping_ms": 7.1,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.110.110",
+   "ping_ms": 6.1,
+   "connect_ms": 13.9,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.13.38",
+   "ping_ms": 8.2,
+   "connect_ms": 13.8,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.2.228",
+   "ping_ms": 5.6,
+   "connect_ms": 13.6,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.101.178",
+   "ping_ms": 7.2,
+   "connect_ms": 14.8,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.250.153",
+   "ping_ms": 7.6,
+   "connect_ms": 13.9,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.221.191",
+   "ping_ms": 7.4,
+   "connect_ms": 13.0,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.0.184",
+   "ping_ms": 6.1,
+   "connect_ms": 14.4,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.0.92",
+   "ping_ms": 6.4,
+   "connect_ms": 14.5,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.206.31",
+   "ping_ms": 5.0,
+   "connect_ms": 13.7,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.102.212",
+   "ping_ms": 6.9,
+   "connect_ms": 14.4,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.17.181",
+   "ping_ms": 9.6,
+   "connect_ms": 12.6,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.66.39",
+   "ping_ms": 5.4,
+   "connect_ms": 13.5,
+   "jitter_ms": 3.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.247.108",
+   "ping_ms": 9.2,
+   "connect_ms": 14.7,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.15.102",
+   "ping_ms": 10.5,
+   "connect_ms": 13.1,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.53.12",
+   "ping_ms": 6.2,
+   "connect_ms": 14.7,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.250.83",
+   "ping_ms": 11.5,
+   "connect_ms": 13.4,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.42.137",
+   "ping_ms": 6.3,
+   "connect_ms": 14.2,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.156",
+   "ping_ms": 5.8,
+   "connect_ms": 14.2,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.52.212",
+   "ping_ms": 6.3,
+   "connect_ms": 14.5,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.65.16",
+   "ping_ms": 6.3,
+   "connect_ms": 14.5,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.37.7",
+   "ping_ms": 6.7,
+   "connect_ms": 14.2,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.40.7",
+   "ping_ms": 6.4,
+   "connect_ms": 14.4,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.248.42",
+   "ping_ms": 7.3,
+   "connect_ms": 14.0,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.226",
+   "ping_ms": 5.9,
+   "connect_ms": 14.3,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.8.73",
+   "ping_ms": 5.8,
+   "connect_ms": 13.6,
+   "jitter_ms": 4.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.162",
+   "ping_ms": 5.7,
+   "connect_ms": 13.8,
+   "jitter_ms": 4.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.56.7",
+   "ping_ms": 8.3,
+   "connect_ms": 13.4,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.35.148",
+   "ping_ms": 6.7,
+   "connect_ms": 14.5,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.22.246",
+   "ping_ms": 5.2,
+   "connect_ms": 13.5,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.8.37",
+   "ping_ms": 7.8,
+   "connect_ms": 14.6,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.81.85",
+   "ping_ms": 7.2,
+   "connect_ms": 15.4,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.18.214",
+   "ping_ms": 5.4,
+   "connect_ms": 13.7,
+   "jitter_ms": 4.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.38.240",
+   "ping_ms": 7.1,
+   "connect_ms": 13.2,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.15.160",
+   "ping_ms": 9.4,
+   "connect_ms": 15.0,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.99.141",
+   "ping_ms": 5.1,
+   "connect_ms": 12.7,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.44.220",
+   "ping_ms": 6.2,
+   "connect_ms": 14.1,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.16.9",
+   "ping_ms": 5.8,
+   "connect_ms": 14.9,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.19.242",
+   "ping_ms": 5.2,
+   "connect_ms": 14.3,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.77.187",
+   "ping_ms": 6.4,
+   "connect_ms": 15.1,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.103.55",
+   "ping_ms": 8.7,
+   "connect_ms": 14.8,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.102.93",
+   "ping_ms": 5.8,
+   "connect_ms": 14.0,
+   "jitter_ms": 3.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.76.225",
+   "ping_ms": 5.6,
+   "connect_ms": 13.5,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.93",
+   "ping_ms": 6.1,
+   "connect_ms": 14.6,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.65.255",
+   "ping_ms": 5.5,
+   "connect_ms": 15.5,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.1.44",
+   "ping_ms": 9.4,
+   "connect_ms": 14.9,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.22.145",
+   "ping_ms": 5.4,
+   "connect_ms": 14.6,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.239.69",
+   "ping_ms": 5.2,
+   "connect_ms": 12.9,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.17.230",
+   "ping_ms": 6.3,
+   "connect_ms": 14.7,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.207.142",
+   "ping_ms": 7.6,
+   "connect_ms": 12.5,
+   "jitter_ms": 7.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.70",
+   "ping_ms": 6.3,
+   "connect_ms": 15.1,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.129.39",
+   "ping_ms": 8.6,
+   "connect_ms": 14.1,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.16.59",
+   "ping_ms": 9.0,
+   "connect_ms": 15.3,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.246.222",
+   "ping_ms": 6.6,
+   "connect_ms": 14.5,
+   "jitter_ms": 4.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.38.144",
+   "ping_ms": 6.8,
+   "connect_ms": 15.1,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.46.231",
+   "ping_ms": 5.1,
+   "connect_ms": 15.1,
+   "jitter_ms": 2.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.33.177",
+   "ping_ms": 5.1,
+   "connect_ms": 14.0,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.32.8",
+   "ping_ms": 5.1,
+   "connect_ms": 13.6,
+   "jitter_ms": 5.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.131.113",
+   "ping_ms": 6.1,
+   "connect_ms": 13.8,
+   "jitter_ms": 5.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.120",
+   "ping_ms": 6.1,
+   "connect_ms": 15.0,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.64.139",
+   "ping_ms": 10.5,
+   "connect_ms": 14.6,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.206.33",
+   "ping_ms": 5.8,
+   "connect_ms": 14.6,
+   "jitter_ms": 4.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.37.239",
+   "ping_ms": 14.7,
+   "connect_ms": 13.6,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.77",
+   "ping_ms": 5.1,
+   "connect_ms": 14.1,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.65.66",
+   "ping_ms": 5.9,
+   "connect_ms": 14.2,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.101.13",
+   "ping_ms": 6.3,
+   "connect_ms": 13.9,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.204.99",
+   "ping_ms": 7.4,
+   "connect_ms": 15.2,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.32.77",
+   "ping_ms": 11.5,
+   "connect_ms": 15.4,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.79.86",
+   "ping_ms": 7.1,
+   "connect_ms": 14.5,
+   "jitter_ms": 4.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.2.4",
+   "ping_ms": 6.7,
+   "connect_ms": 14.7,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.59.151",
+   "ping_ms": 6.1,
+   "connect_ms": 13.8,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.10.204",
+   "ping_ms": 7.6,
+   "connect_ms": 14.7,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.1.42",
+   "ping_ms": 8.1,
+   "connect_ms": 16.1,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.206.185",
+   "ping_ms": 5.8,
+   "connect_ms": 14.7,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.12.222",
+   "ping_ms": 6.3,
+   "connect_ms": 14.4,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.11.25",
+   "ping_ms": 7.8,
+   "connect_ms": 14.0,
+   "jitter_ms": 6.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.58.9",
+   "ping_ms": 6.0,
+   "connect_ms": 15.1,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.33.168",
+   "ping_ms": 7.4,
+   "connect_ms": 15.4,
+   "jitter_ms": 3.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.10.65",
+   "ping_ms": 7.1,
+   "connect_ms": 15.2,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.1.125",
+   "ping_ms": 9.4,
+   "connect_ms": 13.2,
+   "jitter_ms": 8.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.2.238",
+   "ping_ms": 7.2,
+   "connect_ms": 16.6,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.173.160",
+   "ping_ms": 6.2,
+   "connect_ms": 15.5,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.222.60",
+   "ping_ms": 5.8,
+   "connect_ms": 15.7,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.103.76",
+   "ping_ms": 6.8,
+   "connect_ms": 15.5,
+   "jitter_ms": 4.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.20.205",
+   "ping_ms": 6.4,
+   "connect_ms": 15.4,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.10.3",
+   "ping_ms": 9.0,
+   "connect_ms": 16.9,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.8.38",
+   "ping_ms": 5.4,
+   "connect_ms": 15.1,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.57.172",
+   "ping_ms": 5.8,
+   "connect_ms": 15.5,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.6.144",
+   "ping_ms": 8.6,
+   "connect_ms": 14.0,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.98.61",
+   "ping_ms": 5.7,
+   "connect_ms": 17.8,
+   "jitter_ms": 0.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "104.156.81.102",
+   "ping_ms": 6.5,
+   "connect_ms": 15.0,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.254.234",
+   "ping_ms": 7.5,
+   "connect_ms": 16.4,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.58.63",
+   "ping_ms": 10.9,
+   "connect_ms": 14.1,
+   "jitter_ms": 8.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.15.89",
+   "ping_ms": 6.7,
+   "connect_ms": 14.6,
+   "jitter_ms": 7.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.125.50",
+   "ping_ms": 6.2,
+   "connect_ms": 16.3,
+   "jitter_ms": 4.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.40.182",
+   "ping_ms": 6.9,
+   "connect_ms": 13.8,
+   "jitter_ms": 9.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.82.228",
+   "ping_ms": 7.0,
+   "connect_ms": 17.8,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.85.5",
+   "ping_ms": 7.6,
+   "connect_ms": 18.3,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.10.67",
+   "ping_ms": 11.8,
+   "connect_ms": 17.3,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.1.82",
+   "ping_ms": 5.7,
+   "connect_ms": 14.9,
+   "jitter_ms": 8.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.128.218",
+   "ping_ms": 6.7,
+   "connect_ms": 16.9,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.98.56",
+   "ping_ms": 45.8,
+   "connect_ms": 13.5,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.10.61",
+   "ping_ms": 8.7,
+   "connect_ms": 14.4,
+   "jitter_ms": 9.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.201.201",
+   "ping_ms": 5.1,
+   "connect_ms": 15.5,
+   "jitter_ms": 7.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.15.234",
+   "ping_ms": 6.8,
+   "connect_ms": 16.7,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.100.97",
+   "ping_ms": 5.8,
+   "connect_ms": 18.2,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.1.99",
+   "ping_ms": 7.2,
+   "connect_ms": 15.9,
+   "jitter_ms": 7.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.2.105",
+   "ping_ms": 5.4,
+   "connect_ms": 19.0,
+   "jitter_ms": 1.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.45.17",
+   "ping_ms": 5.8,
+   "connect_ms": 14.8,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.17.249",
+   "ping_ms": 5.7,
+   "connect_ms": 18.4,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.17.146",
+   "ping_ms": 7.6,
+   "connect_ms": 18.3,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.4.246",
+   "ping_ms": 6.8,
+   "connect_ms": 16.5,
+   "jitter_ms": 7.0,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.121.237",
+   "ping_ms": 6.6,
+   "connect_ms": 17.3,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.2.114",
+   "ping_ms": 9.8,
+   "connect_ms": 15.8,
+   "jitter_ms": 8.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.234.79",
+   "ping_ms": 5.0,
+   "connect_ms": 19.0,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.194.225",
+   "ping_ms": 5.9,
+   "connect_ms": 16.6,
+   "jitter_ms": 7.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.14.153",
+   "ping_ms": 10.7,
+   "connect_ms": 13.8,
+   "jitter_ms": 13.2,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.254.47",
+   "ping_ms": 7.4,
+   "connect_ms": 18.6,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.38.145",
+   "ping_ms": 6.1,
+   "connect_ms": 15.0,
+   "jitter_ms": 11.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.97.50",
+   "ping_ms": 5.8,
+   "connect_ms": 18.6,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.17.138",
+   "ping_ms": 5.6,
+   "connect_ms": 19.6,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.17.161",
+   "ping_ms": 10.2,
+   "connect_ms": 18.5,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.0.153",
+   "ping_ms": 5.6,
+   "connect_ms": 14.3,
+   "jitter_ms": 15.4,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.0.245",
+   "ping_ms": 6.1,
+   "connect_ms": 16.7,
+   "jitter_ms": 11.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "90.98.14.179",
+   "ping_ms": 9.7,
+   "connect_ms": 18.1,
+   "jitter_ms": 9.3,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.120.64",
+   "ping_ms": 6.9,
+   "connect_ms": 19.3,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.3.8",
+   "ping_ms": 6.0,
+   "connect_ms": 20.0,
+   "jitter_ms": 6.9,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.25.168",
+   "ping_ms": 5.3,
+   "connect_ms": 21.0,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.106.86",
+   "ping_ms": 12.5,
+   "connect_ms": 21.1,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "PDX",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.42.107",
+   "ping_ms": 6.9,
+   "connect_ms": 21.5,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.198.170",
+   "ping_ms": 5.5,
+   "connect_ms": 22.2,
+   "jitter_ms": 5.8,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.153.67",
+   "ping_ms": 7.6,
+   "connect_ms": 24.8,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "YVR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.33.207",
+   "ping_ms": 7.6,
+   "connect_ms": 23.4,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.154.127",
+   "ping_ms": 9.7,
+   "connect_ms": 24.2,
+   "jitter_ms": 5.0,
+   "loss": 0,
+   "colo": "YVR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.37.80",
+   "ping_ms": 7.8,
+   "connect_ms": 24.3,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "KRNT7300056",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.13.18",
+   "ping_ms": 6.5,
+   "connect_ms": 24.4,
+   "jitter_ms": 6.1,
+   "loss": 0,
+   "colo": "BFI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.153.141",
+   "ping_ms": 7.7,
+   "connect_ms": 24.8,
+   "jitter_ms": 8.9,
+   "loss": 0,
+   "colo": "YVR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.93.58",
+   "ping_ms": 15.1,
+   "connect_ms": 29.3,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "PDX",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.93.178",
+   "ping_ms": 15.7,
+   "connect_ms": 30.2,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "PDX",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.68.54",
+   "ping_ms": 22.4,
+   "connect_ms": 47.1,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "PAO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.110.31",
+   "ping_ms": 22.0,
+   "connect_ms": 47.8,
+   "jitter_ms": 4.0,
+   "loss": 0,
+   "colo": "YYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.68.77",
+   "ping_ms": 23.7,
+   "connect_ms": 48.9,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "PAO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.110.209",
+   "ping_ms": 23.0,
+   "connect_ms": 47.9,
+   "jitter_ms": 4.9,
+   "loss": 0,
+   "colo": "YYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.50.226",
+   "ping_ms": 28.2,
+   "connect_ms": 49.6,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "PAO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.48.237",
+   "ping_ms": 24.9,
+   "connect_ms": 48.6,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "PAO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.114.7",
+   "ping_ms": 29.1,
+   "connect_ms": 54.5,
+   "jitter_ms": 4.6,
+   "loss": 0,
+   "colo": "APA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.53.100",
+   "ping_ms": 22.4,
+   "connect_ms": 60.6,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.93.227",
+   "ping_ms": 30.9,
+   "connect_ms": 61.8,
+   "jitter_ms": 1.0,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.53.165",
+   "ping_ms": 19.6,
+   "connect_ms": 61.0,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "YYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.93.153",
+   "ping_ms": 33.5,
+   "connect_ms": 62.6,
+   "jitter_ms": 3.5,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.93.29",
+   "ping_ms": 30.6,
+   "connect_ms": 62.9,
+   "jitter_ms": 3.4,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.42.231",
+   "ping_ms": 30.8,
+   "connect_ms": 63.9,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.42.183",
+   "ping_ms": 32.8,
+   "connect_ms": 64.3,
+   "jitter_ms": 2.1,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.54.87",
+   "ping_ms": 19.7,
+   "connect_ms": 63.2,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "YYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "23.235.42.93",
+   "ping_ms": 29.6,
+   "connect_ms": 65.1,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.110.79",
+   "ping_ms": 21.9,
+   "connect_ms": 70.1,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "YYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.117.107",
+   "ping_ms": 38.4,
+   "connect_ms": 78.7,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.107.47",
+   "ping_ms": 45.9,
+   "connect_ms": 79.0,
+   "jitter_ms": 2.6,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.104.241",
+   "ping_ms": 48.6,
+   "connect_ms": 79.7,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.67.221",
+   "ping_ms": 46.2,
+   "connect_ms": 89.8,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "DEN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.145.84",
+   "ping_ms": 45.4,
+   "connect_ms": 91.4,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "CHI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.84.148",
+   "ping_ms": 47.4,
+   "connect_ms": 96.0,
+   "jitter_ms": 4.9,
+   "loss": 0,
+   "colo": "ORD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.74.66",
+   "ping_ms": 51.4,
+   "connect_ms": 100.3,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "MCI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.66.98",
+   "ping_ms": 42.8,
+   "connect_ms": 87.0,
+   "jitter_ms": 30.4,
+   "loss": 0,
+   "colo": "DEN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.77.123",
+   "ping_ms": 48.2,
+   "connect_ms": 100.4,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "CHI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.111.17",
+   "ping_ms": 50.1,
+   "connect_ms": 101.7,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.67.64",
+   "ping_ms": 42.3,
+   "connect_ms": 94.8,
+   "jitter_ms": 31.2,
+   "loss": 0,
+   "colo": "DEN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.74.6",
+   "ping_ms": 50.9,
+   "connect_ms": 98.2,
+   "jitter_ms": 26.4,
+   "loss": 0,
+   "colo": "MCI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.98.28",
+   "ping_ms": 54.2,
+   "connect_ms": 111.3,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "HNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.97.225",
+   "ping_ms": 53.9,
+   "connect_ms": 111.0,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "HNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.106.160",
+   "ping_ms": 40.2,
+   "connect_ms": 118.7,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.181.59",
+   "ping_ms": 60.9,
+   "connect_ms": 118.6,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "IAH",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.182.216",
+   "ping_ms": 60.0,
+   "connect_ms": 119.3,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "IAH",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.105.22",
+   "ping_ms": 38.4,
+   "connect_ms": 121.4,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "DFW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.160.232",
+   "ping_ms": 62.3,
+   "connect_ms": 118.3,
+   "jitter_ms": 10.3,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.36.238",
+   "ping_ms": 62.0,
+   "connect_ms": 123.0,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.13.150",
+   "ping_ms": 60.7,
+   "connect_ms": 123.4,
+   "jitter_ms": 1.9,
+   "loss": 0,
+   "colo": "PDK",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.14.169",
+   "ping_ms": 60.7,
+   "connect_ms": 123.6,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "PDK",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.29.27",
+   "ping_ms": 59.5,
+   "connect_ms": 120.7,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.19.15",
+   "ping_ms": 59.9,
+   "connect_ms": 122.8,
+   "jitter_ms": 5.6,
+   "loss": 0,
+   "colo": "PDK",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.158.93",
+   "ping_ms": 60.7,
+   "connect_ms": 121.1,
+   "jitter_ms": 11.5,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.148.158",
+   "ping_ms": 65.2,
+   "connect_ms": 126.9,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.45.153",
+   "ping_ms": 66.5,
+   "connect_ms": 129.2,
+   "jitter_ms": 2.2,
+   "loss": 0,
+   "colo": "NYC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.31.197",
+   "ping_ms": 59.0,
+   "connect_ms": 127.7,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.138.92",
+   "ping_ms": 65.1,
+   "connect_ms": 129.8,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.38.27",
+   "ping_ms": 63.9,
+   "connect_ms": 127.5,
+   "jitter_ms": 8.0,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.33.125",
+   "ping_ms": 75.5,
+   "connect_ms": 136.9,
+   "jitter_ms": 1.8,
+   "loss": 0,
+   "colo": "LGA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.86.173",
+   "ping_ms": 46.4,
+   "connect_ms": 141.5,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "ORD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.157.153",
+   "ping_ms": 71.1,
+   "connect_ms": 142.8,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "QRO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.93.149",
+   "ping_ms": 71.4,
+   "connect_ms": 143.1,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "MIA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.120.0",
+   "ping_ms": 70.2,
+   "connect_ms": 143.9,
+   "jitter_ms": 3.1,
+   "loss": 0,
+   "colo": "PPM",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.159.183",
+   "ping_ms": 74.1,
+   "connect_ms": 143.6,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "QRO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.77.87",
+   "ping_ms": 49.3,
+   "connect_ms": 147.4,
+   "jitter_ms": 1.7,
+   "loss": 0,
+   "colo": "CHI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.78.185",
+   "ping_ms": 49.3,
+   "connect_ms": 150.0,
+   "jitter_ms": 4.1,
+   "loss": 0,
+   "colo": "CHI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.150.149",
+   "ping_ms": 50.0,
+   "connect_ms": 150.2,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "MSP",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.10.105",
+   "ping_ms": 59.8,
+   "connect_ms": 173.8,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "DTW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.162.115",
+   "ping_ms": 58.0,
+   "connect_ms": 174.6,
+   "jitter_ms": 5.4,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.161.142",
+   "ping_ms": 61.6,
+   "connect_ms": 175.9,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.162.50",
+   "ping_ms": 57.4,
+   "connect_ms": 176.2,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.158.173",
+   "ping_ms": 63.2,
+   "connect_ms": 175.6,
+   "jitter_ms": 8.9,
+   "loss": 0,
+   "colo": "YYZ",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.182.70",
+   "ping_ms": 59.6,
+   "connect_ms": 178.7,
+   "jitter_ms": 3.8,
+   "loss": 0,
+   "colo": "IAH",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.175.36",
+   "ping_ms": 81.9,
+   "connect_ms": 174.5,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "MFE",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.14.156",
+   "ping_ms": 66.6,
+   "connect_ms": 184.4,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "PDK",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.89.167",
+   "ping_ms": 71.9,
+   "connect_ms": 190.1,
+   "jitter_ms": 2.4,
+   "loss": 0,
+   "colo": "EWR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.89.117",
+   "ping_ms": 69.8,
+   "connect_ms": 193.4,
+   "jitter_ms": 6.3,
+   "loss": 0,
+   "colo": "EWR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.148.118",
+   "ping_ms": 63.4,
+   "connect_ms": 190.8,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.162.64",
+   "ping_ms": 108.3,
+   "connect_ms": 198.1,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.149.113",
+   "ping_ms": 97.6,
+   "connect_ms": 199.8,
+   "jitter_ms": 1.5,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.115.209",
+   "ping_ms": 98.5,
+   "connect_ms": 198.0,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.163.41",
+   "ping_ms": 99.1,
+   "connect_ms": 200.7,
+   "jitter_ms": 4.2,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.182.198",
+   "ping_ms": 70.2,
+   "connect_ms": 214.5,
+   "jitter_ms": 25.9,
+   "loss": 0,
+   "colo": "AZP",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.177.114",
+   "ping_ms": 75.6,
+   "connect_ms": 218.4,
+   "jitter_ms": 20.1,
+   "loss": 0,
+   "colo": "CYW",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.94.89",
+   "ping_ms": 72.0,
+   "connect_ms": 209.0,
+   "jitter_ms": 41.1,
+   "loss": 0,
+   "colo": "MIA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.177.243",
+   "ping_ms": 114.9,
+   "connect_ms": 231.7,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "BOG",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.182.199",
+   "ping_ms": 71.7,
+   "connect_ms": 225.6,
+   "jitter_ms": 15.5,
+   "loss": 0,
+   "colo": "AZP",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.97.255",
+   "ping_ms": 112.0,
+   "connect_ms": 232.8,
+   "jitter_ms": 14.6,
+   "loss": 0,
+   "colo": "BOG",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.51.55",
+   "ping_ms": 121.1,
+   "connect_ms": 246.4,
+   "jitter_ms": 16.7,
+   "loss": 0,
+   "colo": "ICN1450025",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.189.72",
+   "ping_ms": 141.4,
+   "connect_ms": 276.4,
+   "jitter_ms": 2.7,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.77.76",
+   "ping_ms": 139.8,
+   "connect_ms": 276.9,
+   "jitter_ms": 3.5,
+   "loss": 0,
+   "colo": "AMS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.109.200",
+   "ping_ms": 133.5,
+   "connect_ms": 278.1,
+   "jitter_ms": 3.0,
+   "loss": 0,
+   "colo": "LCY",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.224.172",
+   "ping_ms": 138.0,
+   "connect_ms": 273.7,
+   "jitter_ms": 12.7,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.58.84",
+   "ping_ms": 136.7,
+   "connect_ms": 277.1,
+   "jitter_ms": 23.6,
+   "loss": 0,
+   "colo": "LON",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.167.40",
+   "ping_ms": 145.9,
+   "connect_ms": 282.3,
+   "jitter_ms": 15.2,
+   "loss": 0,
+   "colo": "AKL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.5.233",
+   "ping_ms": 140.5,
+   "connect_ms": 285.1,
+   "jitter_ms": 10.4,
+   "loss": 0,
+   "colo": "LON",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.139.32",
+   "ping_ms": 137.3,
+   "connect_ms": 278.1,
+   "jitter_ms": 25.7,
+   "loss": 0,
+   "colo": "AMS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.33.97",
+   "ping_ms": 140.2,
+   "connect_ms": 287.5,
+   "jitter_ms": 10.1,
+   "loss": 0,
+   "colo": "AMS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.135.19",
+   "ping_ms": 147.0,
+   "connect_ms": 282.4,
+   "jitter_ms": 23.7,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.134.77",
+   "ping_ms": 138.8,
+   "connect_ms": 292.3,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.113.126",
+   "ping_ms": 103.7,
+   "connect_ms": 295.2,
+   "jitter_ms": 2.5,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.134.64",
+   "ping_ms": 146.5,
+   "connect_ms": 292.8,
+   "jitter_ms": 12.2,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.230.117",
+   "ping_ms": 149.0,
+   "connect_ms": 295.1,
+   "jitter_ms": 8.2,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.170.250",
+   "ping_ms": 140.6,
+   "connect_ms": 296.9,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.39.193",
+   "ping_ms": 147.2,
+   "connect_ms": 294.5,
+   "jitter_ms": 11.4,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.150.215",
+   "ping_ms": 98.5,
+   "connect_ms": 295.9,
+   "jitter_ms": 9.0,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.118.139",
+   "ping_ms": 141.9,
+   "connect_ms": 290.8,
+   "jitter_ms": 19.4,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.38.214",
+   "ping_ms": 147.9,
+   "connect_ms": 295.0,
+   "jitter_ms": 11.6,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.121.32",
+   "ping_ms": 140.9,
+   "connect_ms": 292.3,
+   "jitter_ms": 17.8,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.191.1",
+   "ping_ms": 136.6,
+   "connect_ms": 288.6,
+   "jitter_ms": 26.1,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.121.206",
+   "ping_ms": 152.3,
+   "connect_ms": 295.9,
+   "jitter_ms": 14.5,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.90.7",
+   "ping_ms": 100.4,
+   "connect_ms": 300.8,
+   "jitter_ms": 5.2,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.29.70",
+   "ping_ms": 152.9,
+   "connect_ms": 296.4,
+   "jitter_ms": 14.3,
+   "loss": 0,
+   "colo": "SCL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.58.182",
+   "ping_ms": 151.0,
+   "connect_ms": 295.9,
+   "jitter_ms": 18.1,
+   "loss": 0,
+   "colo": "MAN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.119.207",
+   "ping_ms": 152.8,
+   "connect_ms": 305.1,
+   "jitter_ms": 3.3,
+   "loss": 0,
+   "colo": "FRA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.20.68",
+   "ping_ms": 101.5,
+   "connect_ms": 306.4,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "NRT",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.5.66",
+   "ping_ms": 160.4,
+   "connect_ms": 305.7,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "BER",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.118.166",
+   "ping_ms": 158.3,
+   "connect_ms": 305.3,
+   "jitter_ms": 12.3,
+   "loss": 0,
+   "colo": "FRA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.241.240",
+   "ping_ms": 165.7,
+   "connect_ms": 307.6,
+   "jitter_ms": 8.6,
+   "loss": 0,
+   "colo": "FRA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.6.167",
+   "ping_ms": 161.6,
+   "connect_ms": 308.4,
+   "jitter_ms": 7.5,
+   "loss": 0,
+   "colo": "BER",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.242.136",
+   "ping_ms": 153.7,
+   "connect_ms": 312.6,
+   "jitter_ms": 6.6,
+   "loss": 0,
+   "colo": "MXP",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.42.83",
+   "ping_ms": 148.8,
+   "connect_ms": 315.7,
+   "jitter_ms": 0.7,
+   "loss": 0,
+   "colo": "CPH",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.118.164",
+   "ping_ms": 154.6,
+   "connect_ms": 308.8,
+   "jitter_ms": 15.7,
+   "loss": 0,
+   "colo": "MUC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.222.224",
+   "ping_ms": 158.6,
+   "connect_ms": 314.0,
+   "jitter_ms": 5.5,
+   "loss": 0,
+   "colo": "SCL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.118.117",
+   "ping_ms": 154.8,
+   "connect_ms": 309.4,
+   "jitter_ms": 14.9,
+   "loss": 0,
+   "colo": "FRA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.21.120",
+   "ping_ms": 172.5,
+   "connect_ms": 302.3,
+   "jitter_ms": 32.7,
+   "loss": 0,
+   "colo": "MNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.53.206",
+   "ping_ms": 156.5,
+   "connect_ms": 311.8,
+   "jitter_ms": 14.7,
+   "loss": 0,
+   "colo": "LIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.173.149",
+   "ping_ms": 154.7,
+   "connect_ms": 312.4,
+   "jitter_ms": 13.7,
+   "loss": 0,
+   "colo": "BMA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.54.4",
+   "ping_ms": 155.4,
+   "connect_ms": 311.0,
+   "jitter_ms": 20.9,
+   "loss": 0,
+   "colo": "LIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.191.56",
+   "ping_ms": 148.6,
+   "connect_ms": 313.1,
+   "jitter_ms": 18.6,
+   "loss": 0,
+   "colo": "MUC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.42.47",
+   "ping_ms": 155.2,
+   "connect_ms": 316.1,
+   "jitter_ms": 13.6,
+   "loss": 0,
+   "colo": "CPH",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.18.247",
+   "ping_ms": 171.2,
+   "connect_ms": 323.6,
+   "jitter_ms": 1.3,
+   "loss": 0,
+   "colo": "VIE",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.138.138",
+   "ping_ms": 159.6,
+   "connect_ms": 323.4,
+   "jitter_ms": 6.0,
+   "loss": 0,
+   "colo": "YSBK1060096",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.90.186",
+   "ping_ms": 162.7,
+   "connect_ms": 321.9,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "LIS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.46.205",
+   "ping_ms": 165.2,
+   "connect_ms": 326.8,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.47.177",
+   "ping_ms": 161.8,
+   "connect_ms": 326.2,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.21.241",
+   "ping_ms": 188.6,
+   "connect_ms": 300.6,
+   "jitter_ms": 58.6,
+   "loss": 0,
+   "colo": "MNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.46.253",
+   "ping_ms": 162.8,
+   "connect_ms": 329.3,
+   "jitter_ms": 3.6,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.42.191",
+   "ping_ms": 167.8,
+   "connect_ms": 327.1,
+   "jitter_ms": 9.6,
+   "loss": 0,
+   "colo": "SYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.17.240",
+   "ping_ms": 166.4,
+   "connect_ms": 326.9,
+   "jitter_ms": 16.0,
+   "loss": 0,
+   "colo": "VIE",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.245.52",
+   "ping_ms": 158.9,
+   "connect_ms": 329.2,
+   "jitter_ms": 13.4,
+   "loss": 0,
+   "colo": "HEL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.27.8",
+   "ping_ms": 170.8,
+   "connect_ms": 338.8,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "KUL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.27.48",
+   "ping_ms": 172.0,
+   "connect_ms": 339.1,
+   "jitter_ms": 9.3,
+   "loss": 0,
+   "colo": "KUL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.27.114",
+   "ping_ms": 166.7,
+   "connect_ms": 338.1,
+   "jitter_ms": 11.5,
+   "loss": 0,
+   "colo": "KUL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.93.54",
+   "ping_ms": 176.3,
+   "connect_ms": 350.8,
+   "jitter_ms": 6.7,
+   "loss": 0,
+   "colo": "GRU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.31.6",
+   "ping_ms": 184.8,
+   "connect_ms": 361.1,
+   "jitter_ms": 1.6,
+   "loss": 0,
+   "colo": "GRU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.45.191",
+   "ping_ms": 188.0,
+   "connect_ms": 362.3,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "QPG",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.2.3",
+   "ping_ms": 181.6,
+   "connect_ms": 359.9,
+   "jitter_ms": 21.2,
+   "loss": 0,
+   "colo": "SOF",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.14.13",
+   "ping_ms": 188.2,
+   "connect_ms": 371.1,
+   "jitter_ms": 8.2,
+   "loss": 0,
+   "colo": "CWB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.130.197",
+   "ping_ms": 194.8,
+   "connect_ms": 385.1,
+   "jitter_ms": 19.0,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.130.250",
+   "ping_ms": 189.8,
+   "connect_ms": 383.6,
+   "jitter_ms": 28.0,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.27.193",
+   "ping_ms": 199.3,
+   "connect_ms": 396.3,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "MAA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.26.197",
+   "ping_ms": 198.2,
+   "connect_ms": 395.5,
+   "jitter_ms": 4.8,
+   "loss": 0,
+   "colo": "MAA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.26.28",
+   "ping_ms": 197.4,
+   "connect_ms": 395.7,
+   "jitter_ms": 8.9,
+   "loss": 0,
+   "colo": "MAA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.6.123",
+   "ping_ms": 142.0,
+   "connect_ms": 405.6,
+   "jitter_ms": 4.5,
+   "loss": 0,
+   "colo": "FOR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.57.226",
+   "ping_ms": 205.6,
+   "connect_ms": 415.0,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "HYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.62.246",
+   "ping_ms": 217.1,
+   "connect_ms": 417.9,
+   "jitter_ms": 6.5,
+   "loss": 0,
+   "colo": "HYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.104.195",
+   "ping_ms": 216.3,
+   "connect_ms": 418.7,
+   "jitter_ms": 5.1,
+   "loss": 0,
+   "colo": "HYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.63.36",
+   "ping_ms": 205.0,
+   "connect_ms": 421.0,
+   "jitter_ms": 8.4,
+   "loss": 0,
+   "colo": "HYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.138.173",
+   "ping_ms": 141.3,
+   "connect_ms": 415.1,
+   "jitter_ms": 21.6,
+   "loss": 0,
+   "colo": "AMS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.124.143",
+   "ping_ms": 145.8,
+   "connect_ms": 414.6,
+   "jitter_ms": 42.5,
+   "loss": 0,
+   "colo": "LCY",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.226.103",
+   "ping_ms": 146.7,
+   "connect_ms": 427.5,
+   "jitter_ms": 21.8,
+   "loss": 0,
+   "colo": "LHR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.123.46",
+   "ping_ms": 153.7,
+   "connect_ms": 435.1,
+   "jitter_ms": 20.5,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.141.70",
+   "ping_ms": 226.9,
+   "connect_ms": 442.9,
+   "jitter_ms": 6.4,
+   "loss": 0,
+   "colo": "FJR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.6.135",
+   "ping_ms": 150.2,
+   "connect_ms": 437.2,
+   "jitter_ms": 22.2,
+   "loss": 0,
+   "colo": "LON",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.36.66",
+   "ping_ms": 154.0,
+   "connect_ms": 442.6,
+   "jitter_ms": 13.3,
+   "loss": 0,
+   "colo": "PAR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.235.194",
+   "ping_ms": 233.5,
+   "connect_ms": 441.2,
+   "jitter_ms": 19.7,
+   "loss": 0,
+   "colo": "WLG",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.210.144",
+   "ping_ms": 225.5,
+   "connect_ms": 443.0,
+   "jitter_ms": 19.7,
+   "loss": 0,
+   "colo": "BOM",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.141.247",
+   "ping_ms": 219.8,
+   "connect_ms": 452.6,
+   "jitter_ms": 2.3,
+   "loss": 0,
+   "colo": "FJR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.30.7",
+   "ping_ms": 152.5,
+   "connect_ms": 450.3,
+   "jitter_ms": 9.1,
+   "loss": 0,
+   "colo": "SCL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.141.145",
+   "ping_ms": 156.3,
+   "connect_ms": 455.3,
+   "jitter_ms": 7.1,
+   "loss": 0,
+   "colo": "DUS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.59.17",
+   "ping_ms": 224.7,
+   "connect_ms": 454.8,
+   "jitter_ms": 9.8,
+   "loss": 0,
+   "colo": "BUR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.142.151",
+   "ping_ms": 225.4,
+   "connect_ms": 455.2,
+   "jitter_ms": 14.2,
+   "loss": 0,
+   "colo": "FJR",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.116.143",
+   "ping_ms": 155.5,
+   "connect_ms": 456.0,
+   "jitter_ms": 17.5,
+   "loss": 0,
+   "colo": "MUC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.138.10",
+   "ping_ms": 139.6,
+   "connect_ms": 447.7,
+   "jitter_ms": 40.7,
+   "loss": 0,
+   "colo": "AMS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.141.53",
+   "ping_ms": 235.4,
+   "connect_ms": 467.8,
+   "jitter_ms": 7.2,
+   "loss": 0,
+   "colo": "IAD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.230.115",
+   "ping_ms": 157.6,
+   "connect_ms": 470.9,
+   "jitter_ms": 6.2,
+   "loss": 0,
+   "colo": "LIM",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.106.51",
+   "ping_ms": 237.8,
+   "connect_ms": 470.9,
+   "jitter_ms": 6.8,
+   "loss": 0,
+   "colo": "QAI",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.229.219",
+   "ping_ms": 156.9,
+   "connect_ms": 472.7,
+   "jitter_ms": 9.3,
+   "loss": 0,
+   "colo": "LIM",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.46.27",
+   "ping_ms": 227.3,
+   "connect_ms": 474.2,
+   "jitter_ms": 8.5,
+   "loss": 0,
+   "colo": "ACC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.228.207",
+   "ping_ms": 160.5,
+   "connect_ms": 473.6,
+   "jitter_ms": 11.6,
+   "loss": 0,
+   "colo": "LIM",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.241.95",
+   "ping_ms": 161.5,
+   "connect_ms": 475.3,
+   "jitter_ms": 18.0,
+   "loss": 0,
+   "colo": "MXP",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.82.199",
+   "ping_ms": 166.5,
+   "connect_ms": 472.9,
+   "jitter_ms": 24.6,
+   "loss": 0,
+   "colo": "MRS",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.30.45",
+   "ping_ms": 168.1,
+   "connect_ms": 482.3,
+   "jitter_ms": 7.4,
+   "loss": 0,
+   "colo": "SYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.125.228",
+   "ping_ms": 163.3,
+   "connect_ms": 482.0,
+   "jitter_ms": 8.0,
+   "loss": 0,
+   "colo": "SYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.16.249",
+   "ping_ms": 156.1,
+   "connect_ms": 486.1,
+   "jitter_ms": 2.9,
+   "loss": 0,
+   "colo": "VIE",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.41.68",
+   "ping_ms": 165.3,
+   "connect_ms": 484.3,
+   "jitter_ms": 9.9,
+   "loss": 0,
+   "colo": "SYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.22.68",
+   "ping_ms": 152.5,
+   "connect_ms": 450.1,
+   "jitter_ms": 79.1,
+   "loss": 0,
+   "colo": "MNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.124.80",
+   "ping_ms": 163.4,
+   "connect_ms": 483.6,
+   "jitter_ms": 12.6,
+   "loss": 0,
+   "colo": "SYD10151",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.62.106",
+   "ping_ms": 165.0,
+   "connect_ms": 479.2,
+   "jitter_ms": 21.8,
+   "loss": 0,
+   "colo": "FCO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.125.128",
+   "ping_ms": 158.6,
+   "connect_ms": 484.1,
+   "jitter_ms": 13.2,
+   "loss": 0,
+   "colo": "SYD",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.45.50",
+   "ping_ms": 168.6,
+   "connect_ms": 491.0,
+   "jitter_ms": 3.2,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.5.94",
+   "ping_ms": 159.6,
+   "connect_ms": 478.9,
+   "jitter_ms": 29.2,
+   "loss": 0,
+   "colo": "BER",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.45.186",
+   "ping_ms": 205.8,
+   "connect_ms": 491.2,
+   "jitter_ms": 5.8,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.19.2",
+   "ping_ms": 244.6,
+   "connect_ms": 484.4,
+   "jitter_ms": 23.7,
+   "loss": 0,
+   "colo": "ACC",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.20.201",
+   "ping_ms": 156.1,
+   "connect_ms": 450.9,
+   "jitter_ms": 100.1,
+   "loss": 0,
+   "colo": "MNL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.106.9",
+   "ping_ms": 247.6,
+   "connect_ms": 505.3,
+   "jitter_ms": 1.4,
+   "loss": 0,
+   "colo": "KTU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.60.67",
+   "ping_ms": 164.5,
+   "connect_ms": 489.7,
+   "jitter_ms": 33.6,
+   "loss": 0,
+   "colo": "FCO",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.93.146",
+   "ping_ms": 175.3,
+   "connect_ms": 520.8,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "GRU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.93.87",
+   "ping_ms": 172.9,
+   "connect_ms": 521.9,
+   "jitter_ms": 5.3,
+   "loss": 0,
+   "colo": "GRU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "151.101.248.69",
+   "ping_ms": 174.0,
+   "connect_ms": 521.7,
+   "jitter_ms": 5.7,
+   "loss": 0,
+   "colo": "GRU",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "199.232.166.85",
+   "ping_ms": 262.9,
+   "connect_ms": 519.4,
+   "jitter_ms": 11.6,
+   "loss": 0,
+   "colo": "BKK",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.101.87",
+   "ping_ms": 187.1,
+   "connect_ms": 543.7,
+   "jitter_ms": 10.3,
+   "loss": 0,
+   "colo": "ADL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.1.104",
+   "ping_ms": 182.5,
+   "connect_ms": 538.5,
+   "jitter_ms": 22.6,
+   "loss": 0,
+   "colo": "SOF",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.170.211",
+   "ping_ms": 272.7,
+   "connect_ms": 555.5,
+   "jitter_ms": 2.0,
+   "loss": 0,
+   "colo": "JNB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.2.106",
+   "ping_ms": 197.6,
+   "connect_ms": 538.8,
+   "jitter_ms": 38.1,
+   "loss": 0,
+   "colo": "SOF",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.171.198",
+   "ping_ms": 275.4,
+   "connect_ms": 557.3,
+   "jitter_ms": 9.7,
+   "loss": 0,
+   "colo": "JNB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.102.78",
+   "ping_ms": 184.9,
+   "connect_ms": 554.6,
+   "jitter_ms": 16.2,
+   "loss": 0,
+   "colo": "ADL",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "146.75.1.127",
+   "ping_ms": 173.1,
+   "connect_ms": 555.9,
+   "jitter_ms": 32.9,
+   "loss": 0,
+   "colo": "SOF",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.25.163",
+   "ping_ms": 194.9,
+   "connect_ms": 584.8,
+   "jitter_ms": 10.5,
+   "loss": 0,
+   "colo": "MAA",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.128.69",
+   "ping_ms": 194.1,
+   "connect_ms": 580.7,
+   "jitter_ms": 22.8,
+   "loss": 0,
+   "colo": "SIN",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "167.82.57.100",
+   "ping_ms": 210.4,
+   "connect_ms": 628.4,
+   "jitter_ms": 10.4,
+   "loss": 0,
+   "colo": "",
+   "ports": [
+    443
+   ],
+   "verified": true
+  },
+  {
+   "ip": "140.248.170.125",
+   "ping_ms": 276.9,
+   "connect_ms": 833.7,
+   "jitter_ms": 14.4,
+   "loss": 0,
+   "colo": "JNB",
+   "ports": [
+    443
+   ],
+   "verified": true
+  }
+ ]
+}
